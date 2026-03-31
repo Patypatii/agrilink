@@ -1,0 +1,10 @@
+node_modules/
+venv/
+.env
+*.log
+dist/
+.expo/
+*.docx
+*.pdf
+output.txt
+output_utf8.txt
