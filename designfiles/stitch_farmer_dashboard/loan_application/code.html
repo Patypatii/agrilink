@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AgriLink AI - Micro-Loan Application</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<!-- Header Section -->
+<div class="flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between border-b border-slate-200 dark:border-slate-800">
+<div class="text-primary flex size-12 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1">AgriLink AI Loan</h2>
+<div class="text-primary flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">help_outline</span>
+</div>
+</div>
+<!-- Progress Indicator -->
+<div class="flex flex-col gap-3 p-6 bg-white dark:bg-background-dark">
+<div class="flex gap-6 justify-between items-center">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold leading-normal">Loan Application</p>
+<p class="text-primary text-sm font-bold leading-normal uppercase tracking-wider">Step 1 of 3</p>
+</div>
+<div class="rounded-full bg-slate-200 dark:bg-slate-800 h-2 w-full overflow-hidden">
+<div class="h-2 rounded-full bg-primary" style="width: 33%;"></div>
+</div>
+</div>
+<!-- Main Form Container -->
+<main class="flex-1 max-w-2xl mx-auto w-full px-4 py-8">
+<!-- Step 1: Purpose -->
+<section class="space-y-6" id="step-1">
+<div class="space-y-2">
+<h3 class="text-slate-900 dark:text-slate-100 tracking-tight text-2xl font-bold leading-tight">What is the purpose of this loan?</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Select the category that best describes your needs for this season.</p>
+</div>
+<div class="flex flex-col gap-4">
+<label class="flex items-center gap-4 rounded-xl border-2 border-primary bg-primary/5 p-4 cursor-pointer transition-all hover:bg-primary/10">
+<input checked="" class="h-5 w-5 border-2 border-primary text-primary focus:ring-primary focus:ring-offset-0" name="purpose" type="radio"/>
+<div class="flex grow flex-col">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">potted_plant</span>
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-normal">Seeds</p>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-normal">Purchase high-yield seeds for the next season</p>
+</div>
+</label>
+<label class="flex items-center gap-4 rounded-xl border border-slate-200 dark:border-slate-800 p-4 cursor-pointer transition-all hover:border-primary/50">
+<input class="h-5 w-5 border-2 border-slate-300 dark:border-slate-700 text-primary focus:ring-primary focus:ring-offset-0" name="purpose" type="radio"/>
+<div class="flex grow flex-col">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-500">agriculture</span>
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-normal">Equipment</p>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-normal">Finance new tools or machinery repairs</p>
+</div>
+</label>
+<label class="flex items-center gap-4 rounded-xl border border-slate-200 dark:border-slate-800 p-4 cursor-pointer transition-all hover:border-primary/50">
+<input class="h-5 w-5 border-2 border-slate-300 dark:border-slate-700 text-primary focus:ring-primary focus:ring-offset-0" name="purpose" type="radio"/>
+<div class="flex grow flex-col">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-slate-500">science</span>
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-normal">Fertilizer</p>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-normal">Bulk purchase of organic or mineral fertilizers</p>
+</div>
+</label>
+</div>
+</section>
+<!-- Step 2 Preview: Amount Selection -->
+<section class="mt-12 space-y-6 opacity-50 pointer-events-none" id="step-2">
+<div class="space-y-2">
+<h3 class="text-slate-900 dark:text-slate-100 tracking-tight text-xl font-bold leading-tight">Amount Selection</h3>
+</div>
+<div class="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800">
+<div class="flex justify-between items-center mb-4">
+<span class="text-sm font-medium">Loan Amount</span>
+<span class="text-2xl font-bold text-primary">$1,200</span>
+</div>
+<input class="w-full h-2 bg-slate-200 dark:bg-slate-800 rounded-lg appearance-none cursor-pointer accent-primary" max="5000" min="100" type="range" value="1200"/>
+<div class="flex justify-between mt-2 text-xs text-slate-500">
+<span>Min $100</span>
+<span>Max $5,000</span>
+</div>
+</div>
+</section>
+<!-- Step 3 Preview: Repayment -->
+<section class="mt-12 space-y-6 opacity-50 pointer-events-none" id="step-3">
+<div class="space-y-2">
+<h3 class="text-slate-900 dark:text-slate-100 tracking-tight text-xl font-bold leading-tight">Harvest-linked Repayment</h3>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800">
+<p class="text-xs text-slate-500 mb-1 uppercase font-bold">Estimated Harvest</p>
+<p class="text-lg font-bold">Sept 2024</p>
+</div>
+<div class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800">
+<p class="text-xs text-slate-500 mb-1 uppercase font-bold">Interest Rate</p>
+<p class="text-lg font-bold text-green-600">4.5% APR</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Actions -->
+<div class="sticky bottom-0 bg-white dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 p-4 mt-auto">
+<div class="max-w-2xl mx-auto flex gap-4">
+<button class="flex-1 min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-12 px-5 bg-primary text-white text-base font-bold transition-all hover:bg-primary/90 active:scale-95">
+<span>Continue to Amount</span>
+</button>
+</div>
+<div class="h-4 bg-transparent"></div>
+</div>
+</div>
+<!-- AI Insight Card (Floating/Contextual) -->
+<div class="fixed bottom-24 right-4 max-w-[280px] bg-primary text-white p-4 rounded-xl shadow-xl border border-white/20 hidden md:block">
+<div class="flex items-start gap-3">
+<div class="bg-white/20 p-2 rounded-lg">
+<span class="material-symbols-outlined text-white">smart_toy</span>
+</div>
+<div>
+<p class="text-xs font-bold uppercase tracking-widest opacity-80 mb-1">AgriLink AI Tip</p>
+<p class="text-sm font-medium leading-relaxed">Based on your region's soil data, selecting "Hybrid Seeds" could increase your yield by 15% this season.</p>
+</div>
+</div>
+</div>
+</body></html>

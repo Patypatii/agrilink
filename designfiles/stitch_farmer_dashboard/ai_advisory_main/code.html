@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>AgriLink AI - Advisory</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-screen w-full flex-col overflow-hidden max-w-md mx-auto bg-white dark:bg-background-dark shadow-2xl">
+<!-- Header -->
+<div class="flex items-center bg-white dark:bg-background-dark p-4 border-b border-slate-200 dark:border-slate-800 justify-between sticky top-0 z-10">
+<div class="flex size-10 shrink-0 items-center overflow-hidden rounded-full bg-primary/10">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Professional portrait of a male farmer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAf_pyRVSqr3nvF0jCtKHMgCbj20A-0_P2Rc-TUkF0UiMAZMOIiAK0gjk16ia21Pv-qw4PN9ScFH_ANSsDlxI-4zaY1-qHgPUXRfV9YPDFTEdc1ITnMsTYfIY1CAKHnEPE_c6TBlxuhaHE8_1WzIL0ciSq18q8EznHTBs0kRAti5Ea5PeKP8qSD4rygbG3Nj_zs2xbs8-_qsX201fw1NEzSzo1pHDnNuOF3FyQDnLECT__armKwyOwpnbIEEmW0KVUwXPtR3K9yQjnY"/>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 ml-3">AgriLink AI</h2>
+<div class="flex gap-2">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="relative flex size-10 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 flex h-2 w-2 rounded-full bg-red-500"></span>
+</button>
+</div>
+</div>
+<!-- Main Content (Scrollable) -->
+<div class="flex-1 overflow-y-auto pb-24">
+<!-- Welcome Section -->
+<div class="p-4 pt-6">
+<div class="flex flex-col">
+<h1 class="text-2xl font-bold text-slate-900 dark:text-slate-100">Hello, Silas</h1>
+<div class="flex items-center gap-1 text-slate-500 dark:text-slate-400 mt-1">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<p class="text-sm font-medium" data-location="Eldoret, Kenya">Eldoret, Kenya</p>
+</div>
+</div>
+</div>
+<!-- AI Quick Ask Bar -->
+<div class="px-4 mb-6">
+<div class="flex items-center gap-3 p-3 rounded-xl bg-primary/5 border border-primary/20">
+<div class="size-10 rounded-lg bg-primary flex items-center justify-center text-white shrink-0">
+<span class="material-symbols-outlined">smart_toy</span>
+</div>
+<div class="flex-1">
+<p class="text-xs font-semibold text-primary uppercase tracking-wider">AI Assistant</p>
+<p class="text-sm text-slate-700 dark:text-slate-300">How can I help your farm today?</p>
+</div>
+<button class="bg-primary text-white px-4 py-2 rounded-lg text-sm font-bold shadow-sm shadow-primary/20">
+                        Ask AI
+                    </button>
+</div>
+</div>
+<!-- Current Health Cards -->
+<div class="px-4 space-y-4">
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100">Current Crop Health</h3>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-2 rounded-xl p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center justify-between mb-1">
+<span class="material-symbols-outlined text-green-500">potted_plant</span>
+<span class="text-xs font-bold text-green-600 bg-green-100 dark:bg-green-900/30 px-2 py-0.5 rounded-full">+2%</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Maize Health</p>
+<p class="text-slate-900 dark:text-slate-100 text-3xl font-bold">85%</p>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+<div class="bg-green-500 h-full w-[85%]"></div>
+</div>
+</div>
+<div class="flex flex-col gap-2 rounded-xl p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center justify-between mb-1">
+<span class="material-symbols-outlined text-blue-500">water_drop</span>
+<span class="text-xs font-bold text-red-600 bg-red-100 dark:bg-red-900/30 px-2 py-0.5 rounded-full">-5%</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Soil Moisture</p>
+<p class="text-slate-900 dark:text-slate-100 text-3xl font-bold">62%</p>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+<div class="bg-blue-500 h-full w-[62%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Recent Alerts -->
+<div class="px-4 mt-8">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100">Recent Alerts</h3>
+<button class="text-primary text-sm font-semibold">View All</button>
+</div>
+<div class="space-y-3">
+<div class="flex items-start gap-4 p-4 rounded-xl bg-amber-50 dark:bg-amber-900/10 border border-amber-200 dark:border-amber-900/30">
+<div class="size-10 rounded-full bg-amber-100 dark:bg-amber-900/50 flex items-center justify-center text-amber-600 shrink-0">
+<span class="material-symbols-outlined">warning</span>
+</div>
+<div>
+<p class="text-sm font-bold text-slate-900 dark:text-slate-100">Possible Pest Detected</p>
+<p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Satellite images indicate irregular leaf patterns in Section B. Immediate inspection recommended.</p>
+<p class="text-[10px] text-slate-400 dark:text-slate-500 mt-2 font-medium">2 HOURS AGO</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 rounded-xl bg-blue-50 dark:bg-blue-900/10 border border-blue-200 dark:border-blue-900/30">
+<div class="size-10 rounded-full bg-blue-100 dark:bg-blue-900/50 flex items-center justify-center text-blue-600 shrink-0">
+<span class="material-symbols-outlined">rainy</span>
+</div>
+<div>
+<p class="text-sm font-bold text-slate-900 dark:text-slate-100">Heavy Rain Warning</p>
+<p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Expect heavy rainfall starting tomorrow 4:00 PM. Check your drainage channels.</p>
+<p class="text-[10px] text-slate-400 dark:text-slate-500 mt-2 font-medium">5 HOURS AGO</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Personalized Suggestions -->
+<div class="px-4 mt-8">
+<h3 class="text-lg font-bold text-slate-900 dark:text-slate-100 mb-4">Personalized Suggestions</h3>
+<div class="flex gap-4 overflow-x-auto pb-4 no-scrollbar">
+<div class="min-w-[240px] p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="size-12 rounded-lg bg-slate-100 dark:bg-slate-800 mb-4 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">science</span>
+</div>
+<p class="text-sm font-bold text-slate-900 dark:text-slate-100 mb-1">Optimize Fertilizer</p>
+<p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Based on your last soil test, a Nitrogen boost is recommended for Section A.</p>
+<button class="mt-4 text-xs font-bold text-primary flex items-center gap-1">
+                            See Instructions <span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+<div class="min-w-[240px] p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="size-12 rounded-lg bg-slate-100 dark:bg-slate-800 mb-4 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">calendar_month</span>
+</div>
+<p class="text-sm font-bold text-slate-900 dark:text-slate-100 mb-1">Harvest Window</p>
+<p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Optimal harvest dates for your beans are approaching (Oct 12-15).</p>
+<button class="mt-4 text-xs font-bold text-primary flex items-center gap-1">
+                            Add to Calendar <span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="absolute bottom-0 w-full flex gap-2 border-t border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md px-4 pb-6 pt-3 z-20">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined text-[24px]">potted_plant</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Crops</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-[24px] fill-[1]">smart_toy</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Advisory</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined text-[24px]">storefront</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Market</p>
+</a>
+</div>
+</div>
+<style>
+        /* Custom scrollbar hiding for suggestions */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>

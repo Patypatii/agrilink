@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AgriLink AI - Trade Confirmation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full max-w-md mx-auto flex-col bg-white dark:bg-background-dark overflow-x-hidden shadow-2xl">
+<!-- Top App Bar -->
+<div class="flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between border-b border-slate-200 dark:border-slate-800">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Trade Confirmation</h2>
+<div class="size-10"></div> <!-- Spacer for balance -->
+</div>
+<!-- Trust Badge Section -->
+<div class="px-4 pt-6 flex flex-col items-center">
+<div class="bg-primary/10 text-primary px-4 py-2 rounded-full flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-sm">verified_user</span>
+<span class="text-xs font-bold uppercase tracking-wider">Secure Transaction</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-[24px] font-bold leading-tight tracking-tight text-center">Review Proposal</h2>
+<p class="text-slate-500 dark:text-slate-400 text-sm text-center mt-1">Please verify the details below before finalizing the trade agreement.</p>
+</div>
+<!-- Summary Cards -->
+<div class="px-4 mt-6 space-y-3">
+<h3 class="text-slate-900 dark:text-slate-100 text-sm font-bold uppercase tracking-widest px-1">Parties</h3>
+<div class="flex items-center gap-4 bg-slate-50 dark:bg-slate-900/50 border border-slate-100 dark:border-slate-800 p-4 rounded-xl">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-12 w-12 border-2 border-primary/20" data-alt="Professional buyer profile headshot portrait" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDvB7UE9EYOEsBo_oPhy1ohfajHuWpmM3OoNyJs0ma352hmxdG-RoQXn45VkM7uERbLv7NNrcideT5NMzXO7KoRUjnpkqYo2NPLqWL4W70f0pMi3M3CrrOawdS5mD2jkIU6Uv3fFAHDt7MQRTnWLIbFpKmxn_6L30i0skWIZBtEI-NbGSefOEWq5OQOuVVYVdEDn7Szp1rZFnLaGoHB8PETsAaCDlqdL5EYoz2I6jNjXngpA0_RowR6pR4hDUeh-7chpWbcz8mAcPmb")'></div>
+<div class="flex flex-col justify-center flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-semibold leading-normal line-clamp-1">Green Valley Co.</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-normal leading-normal">Verified Enterprise Buyer • Rating 4.9/5</p>
+</div>
+<div class="shrink-0">
+<span class="material-symbols-outlined text-primary">verified</span>
+</div>
+</div>
+<h3 class="text-slate-900 dark:text-slate-100 text-sm font-bold uppercase tracking-widest px-1 pt-4">Trade Details</h3>
+<!-- Crop & Variety -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark border border-slate-100 dark:border-slate-800 px-4 py-3 rounded-xl justify-between">
+<div class="flex items-center gap-3">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">eco</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">Crop &amp; Variety</p>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Organic Wheat (Grade A)</p>
+</div>
+</div>
+</div>
+<!-- Quantity -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark border border-slate-100 dark:border-slate-800 px-4 py-3 rounded-xl justify-between">
+<div class="flex items-center gap-3">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">balance</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">Quantity</p>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold">500 Metric Tons</p>
+</div>
+</div>
+</div>
+<!-- Delivery Date -->
+<div class="flex items-center gap-4 bg-white dark:bg-background-dark border border-slate-100 dark:border-slate-800 px-4 py-3 rounded-xl justify-between">
+<div class="flex items-center gap-3">
+<div class="text-primary flex items-center justify-center rounded-lg bg-primary/10 shrink-0 size-10">
+<span class="material-symbols-outlined">calendar_today</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">Expected Delivery</p>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold">Oct 15 - Oct 20, 2024</p>
+</div>
+</div>
+</div>
+<!-- Total Estimated Value -->
+<div class="mt-6 bg-slate-900 dark:bg-primary rounded-xl p-5 text-white shadow-lg">
+<div class="flex justify-between items-center mb-1">
+<span class="text-slate-300 dark:text-primary/20 text-xs font-medium uppercase tracking-wider">Total Estimated Value</span>
+<span class="material-symbols-outlined text-slate-400 dark:text-white/60">info</span>
+</div>
+<div class="text-2xl font-bold">$142,500.00</div>
+<div class="text-[10px] text-slate-400 dark:text-white/70 mt-1 uppercase">Calculated based on current market index + Premium</div>
+</div>
+</div>
+<!-- Footer / Action Area -->
+<div class="mt-auto p-4 bg-white dark:bg-background-dark border-t border-slate-100 dark:border-slate-800">
+<label class="flex items-start gap-3 px-1 mb-6 cursor-pointer">
+<div class="relative flex items-center mt-1">
+<input class="peer h-5 w-5 cursor-pointer appearance-none rounded border border-slate-300 dark:border-slate-600 checked:bg-primary checked:border-primary transition-all" type="checkbox"/>
+<span class="material-symbols-outlined absolute text-white opacity-0 peer-checked:opacity-100 pointer-events-none text-sm left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">check</span>
+</div>
+<span class="text-slate-600 dark:text-slate-400 text-xs leading-relaxed">
+                    I agree to the <a class="text-primary font-semibold underline" href="#">AgriLink Terms &amp; Conditions</a> and confirm that all trade details provided are accurate for binding contract generation.
+                </span>
+</label>
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-transform active:scale-[0.98]">
+<span>Confirm &amp; Send Proposal</span>
+<span class="material-symbols-outlined">send</span>
+</button>
+<p class="text-center text-slate-400 text-[10px] mt-4 uppercase tracking-tighter">
+                Encoded with 256-bit SSL encryption
+            </p>
+</div>
+<div class="h-6 bg-white dark:bg-background-dark"></div>
+</div>
+</body></html>

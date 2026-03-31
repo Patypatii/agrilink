@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>AgriLink AI Health Lab Analysis</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<header class="flex items-center bg-white dark:bg-slate-900 p-4 border-b border-slate-200 dark:border-slate-800 justify-between sticky top-0 z-10">
+<div class="text-primary flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-tight flex-1 text-center">Health Lab Analysis</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex cursor-pointer items-center justify-center rounded-lg size-10 bg-transparent text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">info</span>
+</button>
+</div>
+</header>
+<main class="flex-1 pb-24">
+<div class="px-4 pt-6 pb-2">
+<h2 class="text-slate-900 dark:text-white text-2xl font-bold leading-tight tracking-tight">Upload Results</h2>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-1">Get an AI-powered breakdown of your medical reports.</p>
+</div>
+<div class="flex flex-col p-4">
+<div class="flex flex-col items-center gap-6 rounded-xl border-2 border-dashed border-primary/30 bg-white dark:bg-slate-900/50 px-6 py-12 transition-all hover:border-primary/50">
+<div class="flex flex-col items-center gap-3">
+<div class="size-16 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined !text-4xl">cloud_upload</span>
+</div>
+<div class="flex max-w-[480px] flex-col items-center gap-1">
+<p class="text-slate-900 dark:text-white text-lg font-bold tracking-tight text-center">Drop your report here</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal text-center">Supports PDF, JPG, or PNG formats</p>
+</div>
+</div>
+<button class="flex min-w-[140px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-11 px-6 bg-primary text-white text-sm font-bold tracking-wide transition-all hover:bg-primary/90 shadow-sm shadow-primary/20">
+<span class="truncate">Select File</span>
+</button>
+</div>
+</div>
+<div class="px-4 pb-3 pt-6">
+<div class="flex items-center justify-between">
+<h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-tight">Recent Analysis</h2>
+<span class="text-xs font-semibold text-primary px-2 py-1 bg-primary/10 rounded">Last updated: Today</span>
+</div>
+</div>
+<div class="flex flex-col gap-4 px-4">
+<div class="bg-white dark:bg-slate-900 p-5 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white font-bold text-lg">Glucose (Fasting)</span>
+<span class="text-slate-500 dark:text-slate-400 text-sm italic">Blood sugar levels</span>
+</div>
+<span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400">Normal</span>
+</div>
+<div class="flex items-center gap-4 mb-3">
+<div class="text-2xl font-bold text-slate-900 dark:text-white">92 <span class="text-sm font-normal text-slate-500">mg/dL</span></div>
+<div class="flex-1 h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden relative">
+<div class="absolute top-0 left-0 h-full bg-green-500 w-[45%]"></div>
+<div class="absolute top-0 left-[70%] h-full w-[1px] bg-slate-400"></div>
+</div>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+<strong>What it is:</strong> Glucose is the main sugar found in your blood. It comes from the food you eat and is your body's primary source of energy.
+                    </p>
+</div>
+<div class="bg-white dark:bg-slate-900 p-5 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white font-bold text-lg">Hemoglobin (Hb)</span>
+<span class="text-slate-500 dark:text-slate-400 text-sm italic">Iron-rich protein in red cells</span>
+</div>
+<span class="px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-400">At Risk (Low)</span>
+</div>
+<div class="flex items-center gap-4 mb-3">
+<div class="text-2xl font-bold text-slate-900 dark:text-white">11.2 <span class="text-sm font-normal text-slate-500">g/dL</span></div>
+<div class="flex-1 h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden relative">
+<div class="absolute top-0 left-0 h-full bg-amber-500 w-[25%]"></div>
+</div>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+<strong>What it is:</strong> Hemoglobin is the protein in your red blood cells that carries oxygen from your lungs to the rest of your body. Low levels can indicate anemia or iron deficiency.
+                    </p>
+</div>
+<div class="bg-white dark:bg-slate-900 p-5 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex justify-between items-start mb-4">
+<div class="flex flex-col">
+<span class="text-slate-900 dark:text-white font-bold text-lg">Total Cholesterol</span>
+<span class="text-slate-500 dark:text-slate-400 text-sm italic">Fatty substance in blood</span>
+</div>
+<span class="px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400">Normal</span>
+</div>
+<div class="flex items-center gap-4 mb-3">
+<div class="text-2xl font-bold text-slate-900 dark:text-white">185 <span class="text-sm font-normal text-slate-500">mg/dL</span></div>
+<div class="flex-1 h-2 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden relative">
+<div class="absolute top-0 left-0 h-full bg-green-500 w-[60%]"></div>
+</div>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed">
+<strong>What it is:</strong> Cholesterol is a waxy substance used to build cells. Too much can lead to plaque buildup in arteries. Your current levels are within the healthy range.
+                    </p>
+</div>
+</div>
+<div class="p-4 mt-4">
+<div class="bg-primary/5 dark:bg-primary/10 border border-primary/20 rounded-xl p-4 flex gap-4">
+<span class="material-symbols-outlined text-primary">psychology</span>
+<div>
+<h4 class="font-bold text-primary text-sm">AI Recommendation</h4>
+<p class="text-slate-600 dark:text-slate-300 text-sm mt-1">Based on your Hemoglobin levels, consider increasing iron-rich foods like spinach, lentils, or consult with our AI Coach for a tailored nutrition plan.</p>
+</div>
+</div>
+</div>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md px-4 pb-6 pt-3 z-20">
+<div class="flex gap-2 max-w-lg mx-auto">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined !fill-1">science</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Labs</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">smart_toy</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">AI Coach</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Profile</p>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

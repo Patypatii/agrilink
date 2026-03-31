@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AgriLink AI Farmer Community Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full max-w-[480px] mx-auto flex-col bg-background-light dark:bg-background-dark overflow-x-hidden border-x border-slate-200 dark:border-slate-800">
+<header class="flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-slate-100 dark:border-slate-800">
+<div class="flex size-10 shrink-0 items-center overflow-hidden rounded-full">
+<div class="bg-primary/10 flex items-center justify-center size-full">
+<span class="material-symbols-outlined text-primary">agriculture</span>
+</div>
+</div>
+<div class="flex-1 px-3">
+<h1 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight">AgriLink AI</h1>
+<p class="text-xs text-slate-500">Farmer Community Hub</p>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex size-10 items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+<span class="material-symbols-outlined text-[24px]">notifications</span>
+</button>
+</div>
+</header>
+<div class="px-4 py-4">
+<label class="flex flex-col min-w-40 h-12 w-full">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full shadow-sm">
+<div class="text-slate-400 flex border-none bg-white dark:bg-slate-800 items-center justify-center pl-4 rounded-l-xl border-r-0">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-r-xl text-slate-900 dark:text-slate-100 focus:outline-0 focus:ring-0 border-none bg-white dark:bg-slate-800 focus:border-none h-full placeholder:text-slate-400 px-4 pl-2 text-base font-normal leading-normal" placeholder="Search SACCOs or Partners" value=""/>
+</div>
+</label>
+</div>
+<div class="flex gap-3 px-4 pb-4 overflow-x-auto no-scrollbar">
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary text-white px-5 shadow-md shadow-primary/20">
+<span class="text-sm font-semibold leading-normal">All</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4">
+<span class="text-slate-700 dark:text-slate-300 text-sm font-medium leading-normal">SACCOs</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4">
+<span class="text-slate-700 dark:text-slate-300 text-sm font-medium leading-normal">Cooperatives</span>
+</button>
+<button class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-4">
+<span class="text-slate-700 dark:text-slate-300 text-sm font-medium leading-normal">Partners</span>
+</button>
+</div>
+<section class="px-4 mb-6">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">My Groups</h2>
+<button class="text-primary text-sm font-semibold">View All</button>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-primary">groups</span>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-white text-sm">Coffee Planters</h3>
+<p class="text-xs text-slate-500 mt-1">124 Members</p>
+</div>
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700">
+<div class="w-12 h-12 rounded-lg bg-green-500/10 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-green-600">account_balance</span>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-white text-sm">Equity SACCO</h3>
+<p class="text-xs text-slate-500 mt-1">Active Wallet</p>
+</div>
+</div>
+</section>
+<section class="px-4 mb-6">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Recommended Partnerships</h2>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800 p-3 rounded-xl border border-slate-100 dark:border-slate-700">
+<div class="size-14 rounded-lg bg-slate-100 dark:bg-slate-700 flex items-center justify-center overflow-hidden">
+<div class="w-full h-full bg-cover bg-center" data-alt="Modern laboratory for agricultural soil testing" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBAcXjudhw9G2E0quTkEBXwYCZ9-xWqA9MnDcIdZZWwc4dLXOnrStiDhwYDvGUWWQbwOLjSx2rYjIy3CkUmLxQjuxQCm6eORHqIm8B2aFT6twcKqY_zhf1sbeCSqvMzdyk6yzYiRVd_73yDRLqfxh0C6yK5rU7S3axBvkJmVBA0FI6OQaCrEzfU9QsBKfdTxT9nEy4wUyTD8yGwuW58qIWFFMtH6_pjBcOCIRCMtn8EkDVmAvqf3HeCQuyJqRbQHiTJFp0bF0WkGEqf')"></div>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-slate-900 dark:text-white">SoilHealth AI</h4>
+<p class="text-xs text-slate-500">Precision Analysis Partner</p>
+</div>
+<button class="bg-primary/10 text-primary px-3 py-1.5 rounded-lg text-xs font-bold">Connect</button>
+</div>
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800 p-3 rounded-xl border border-slate-100 dark:border-slate-700">
+<div class="size-14 rounded-lg bg-slate-100 dark:bg-slate-700 flex items-center justify-center overflow-hidden">
+<div class="w-full h-full bg-cover bg-center" data-alt="High-tech farming tractor in a green field" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCoh7pV7ZQsWuUAaTxyQx0xHzCEC0D94ThgOST70gW5vkPMukoSbp5WEYezr3K2nhJsLsmQHzb6uvSUiLA5NfHCT-KVhEV36SEUZFoCR-lNzoS-7lAlvv7BrHwfzoCgbIDE8_krjVPkWM_APAdgj3jBg5ICW_E9f6vphaZtSXSXtOv7uGzw2D3oULRztsb3Q6RI7o_jARGSrX1rXJmyy6PtLgvk8rPXKyLNCmUYmVplk47mJ2QcbgAlDVewECAmb_xrTUaEPUXt7ovA')"></div>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-slate-900 dark:text-white">AgriLease Co.</h4>
+<p class="text-xs text-slate-500">Equipment Financing</p>
+</div>
+<button class="bg-primary/10 text-primary px-3 py-1.5 rounded-lg text-xs font-bold">Connect</button>
+</div>
+</div>
+</section>
+<section class="px-4 mb-20">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Local SACCOs</h2>
+</div>
+<div class="relative w-full h-40 rounded-xl overflow-hidden mb-4 bg-slate-200 dark:bg-slate-800">
+<div class="absolute inset-0 bg-cover bg-center opacity-80" data-alt="Simplified map view of a rural agricultural area" data-location="Nairobi, Kenya" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBNXLcsX2dfJhAklOlGkGCYV6Ty8j28s-wTHA-6mJBEVG3qixDGlAI4J_4iezHbQOJCJXFhCmR5tLVbYfsy4XcBKlqHjPef9upoy0sZMaP190CIcO_lWbEM-1wNooatfZdW96EisXbNhDPl3ZDhSxE5NXS_EKzzRZjKRuCW9dysKD1NJZHBePU8FJZnpHLCrNPiGpS6kTcIO0dKgcfUxSBZCsh0h-3XxejDE0-vj2Eaq999h0nSRL-OCTxP63ZvU2nhy8RGRdJVy2Pe')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+<div class="absolute bottom-3 left-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-white text-sm">location_on</span>
+<span class="text-white text-xs font-medium">4 SACCOs near your farm</span>
+</div>
+</div>
+<div class="flex items-start gap-4 bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-100 dark:border-slate-700">
+<div class="size-10 rounded-full bg-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-white">apartment</span>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white">Central Highlands SACCO</h4>
+<p class="text-sm text-slate-500 mt-1 leading-relaxed">Member-owned financial cooperative providing low-interest farm inputs and insurance.</p>
+<div class="flex items-center gap-4 mt-3">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-amber-500 text-sm">star</span>
+<span class="text-xs font-bold text-slate-700 dark:text-slate-300">4.8</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-slate-400 text-sm">distance</span>
+<span class="text-xs text-slate-500">1.2 km</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<nav class="fixed bottom-0 w-full max-w-[480px] bg-white dark:bg-background-dark border-t border-slate-100 dark:border-slate-800 px-4 pb-4 pt-2 z-20">
+<div class="flex gap-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium uppercase tracking-wider">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined font-fill">groups</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Hub</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<p class="text-[10px] font-medium uppercase tracking-wider">Finance</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<p class="text-[10px] font-medium uppercase tracking-wider">Market</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium uppercase tracking-wider">Profile</p>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

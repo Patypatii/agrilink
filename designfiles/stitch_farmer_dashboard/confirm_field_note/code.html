@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AgriLink AI - Confirm Field Note</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="max-w-md mx-auto bg-white dark:bg-slate-900 min-h-screen shadow-xl flex flex-col">
+<!-- Top App Bar -->
+<header class="flex items-center p-4 border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 sticky top-0 z-10">
+<button class="text-slate-600 dark:text-slate-400 p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold tracking-tight pr-10">Confirm Field Note</h1>
+</header>
+<main class="flex-1 p-4 space-y-6 overflow-y-auto">
+<!-- Voice Transcript Card -->
+<section class="space-y-3">
+<div class="flex items-center justify-between">
+<h3 class="text-sm font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Transcribed Note</h3>
+<span class="flex items-center gap-1 text-xs font-medium text-primary">
+<span class="material-symbols-outlined text-sm">mic</span>
+                        Recorded 2m ago
+                    </span>
+</div>
+<div class="relative group">
+<textarea class="w-full min-h-[160px] p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/50 focus:ring-2 focus:ring-primary focus:border-transparent transition-all text-slate-800 dark:text-slate-200 resize-none leading-relaxed" placeholder="Voice transcript will appear here...">I noticed some unusual yellowing on the leaf edges in the Northeast corner of Corn Field B. It looks like it could be a nitrogen deficiency or possibly early signs of blight. Soil moisture feels a bit low in that patch as well. Need to check the irrigation pressure for Zone 4.</textarea>
+<div class="absolute bottom-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-slate-400">edit</span>
+</div>
+</div>
+</section>
+<!-- Categorization -->
+<section class="space-y-3">
+<h3 class="text-sm font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Categorize</h3>
+<div class="flex flex-wrap gap-2">
+<button class="flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary border border-primary/20 font-medium text-sm hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-[18px]">bug_report</span>
+                        Pest
+                    </button>
+<button class="flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-transparent font-medium text-sm hover:border-slate-300 dark:hover:border-slate-600 transition-all">
+<span class="material-symbols-outlined text-[18px]">water_drop</span>
+                        Irrigation
+                    </button>
+<button class="flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-transparent font-medium text-sm hover:border-slate-300 dark:hover:border-slate-600 transition-all">
+<span class="material-symbols-outlined text-[18px]">eco</span>
+                        Growth
+                    </button>
+<button class="flex items-center gap-2 px-4 py-2 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-transparent font-medium text-sm hover:border-slate-300 dark:hover:border-slate-600 transition-all">
+<span class="material-symbols-outlined text-[18px]">add</span>
+                        Other
+                    </button>
+</div>
+</section>
+<!-- Attachments & Location -->
+<section class="grid grid-cols-2 gap-4">
+<div class="space-y-3">
+<h3 class="text-sm font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Photo</h3>
+<div class="relative aspect-square rounded-xl overflow-hidden border-2 border-dashed border-slate-200 dark:border-slate-800 group hover:border-primary transition-colors">
+<img alt="Field crop leaf sample" class="w-full h-full object-cover" data-alt="Close up of a corn leaf with yellowing edges" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkHGOZBKEEm0UEotpz3K0a8IZb2NM8yJRhtGUlNeXmEElx10gD0IM4dxux0ivotnPI8_XxES7aZaRe7Cq-_kGZDFdNO7nakYkfjRvqibjMPwj0dhO4iJk7Q-VbOGXwrRffTm3X7kuCqnpgHao5nbg85uumBYNyoxwujXzwD2SZUTZzanRpzqLEs1x8iDtJYQuSu6xKrQmOIbjyf3_otuhmuN2Uf0KoQO8ym1iQ3v-mZtbCaFJihluIgjUbZr2MD_2wUts5ws-sAPTm"/>
+<button class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white text-3xl">add_a_photo</span>
+</button>
+</div>
+</div>
+<div class="space-y-3">
+<h3 class="text-sm font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Location</h3>
+<div class="relative aspect-square rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 group">
+<div class="absolute inset-0 bg-slate-200 dark:bg-slate-800 animate-pulse"></div>
+<img alt="Satellite view of farm field" class="w-full h-full object-cover relative z-1" data-alt="Satellite view of agricultural field plots" data-location="Kansas" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaYZ_Sn336M4nJFJfYSd1jjCdIIdlYuMRCbww9lJ0c9LpHL6YY7rQdYWMsaZR5vaemdF1OzWiSc_mduVRqvrzsul2eeutNU6ze8FiK-atM95aUJrcp6wvXYZZhnbnQMLmC26tkXfTRoZj8N7ksi4izg92fSgzCCIa2TYUV093Rfa33YIJx8UPBRHWPElZl7H28bC9yuIw907uOqdutbRjUc_gwmUx0SDdmv3X_J-yBUlG502fQaY3wxp_WUw4Gwyc3UAuZ8Mu0c80b"/>
+<div class="absolute inset-0 flex items-center justify-center z-10 pointer-events-none">
+<span class="material-symbols-outlined text-primary text-4xl drop-shadow-md">location_on</span>
+</div>
+<div class="absolute bottom-0 left-0 right-0 p-2 bg-black/60 z-20 text-[10px] text-white font-medium text-center">
+                            Field B - Zone 4
+                        </div>
+</div>
+</div>
+</section>
+</main>
+<!-- Action Buttons -->
+<footer class="p-4 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 space-y-3">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">save</span>
+                Save Note
+            </button>
+<button class="w-full bg-slate-100 dark:bg-slate-800 hover:bg-red-50 dark:hover:bg-red-900/20 text-slate-600 dark:text-slate-400 hover:text-red-600 dark:hover:text-red-400 font-semibold py-3 rounded-xl transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">delete</span>
+                Discard
+            </button>
+</footer>
+</div>
+</body></html>

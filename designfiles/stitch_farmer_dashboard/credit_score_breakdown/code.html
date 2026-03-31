@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Credit Score Breakdown</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="max-w-md mx-auto bg-white dark:bg-slate-900 min-h-screen flex flex-col shadow-xl">
+<header class="flex items-center p-4 border-b border-slate-100 dark:border-slate-800 sticky top-0 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md z-10">
+<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined text-slate-600 dark:text-slate-400">arrow_back</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold tracking-tight pr-10">Credit Score Breakdown</h1>
+</header>
+<main class="flex-1 overflow-y-auto pb-24">
+<section class="py-10 px-6 flex flex-col items-center border-b border-slate-50 dark:border-slate-800">
+<div class="relative flex items-center justify-center">
+<svg class="w-48 h-48 transform -rotate-90">
+<circle class="text-slate-100 dark:text-slate-800" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-width="12"></circle>
+<circle class="text-primary" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-dasharray="552.9" stroke-dashoffset="82" stroke-linecap="round" stroke-width="12"></circle>
+</svg>
+<div class="absolute flex flex-col items-center">
+<span class="text-5xl font-extrabold tracking-tighter text-slate-900 dark:text-white">842</span>
+<span class="text-sm font-semibold uppercase tracking-widest text-primary mt-1">Excellent</span>
+</div>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-6 text-center max-w-xs">
+                    Your score is higher than 92% of farmers in your region. You qualify for Tier 1 financing rates.
+                </p>
+</section>
+<section class="p-6">
+<h2 class="text-lg font-bold mb-6">Score Factors</h2>
+<div class="space-y-6">
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-end">
+<div class="flex flex-col">
+<span class="font-semibold text-slate-800 dark:text-slate-200">Harvest Consistency</span>
+<span class="text-xs text-slate-500 dark:text-slate-400 italic">High yields over 3 seasons</span>
+</div>
+<span class="text-primary font-bold">40%</span>
+</div>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-2.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 40%"></div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-end">
+<div class="flex flex-col">
+<span class="font-semibold text-slate-800 dark:text-slate-200">Repayment History</span>
+<span class="text-xs text-slate-500 dark:text-slate-400 italic">All installments paid on time</span>
+</div>
+<span class="text-primary font-bold">30%</span>
+</div>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-2.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 30%"></div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-end">
+<div class="flex flex-col">
+<span class="font-semibold text-slate-800 dark:text-slate-200">Market Participation</span>
+<span class="text-xs text-slate-500 dark:text-slate-400 italic">Active seller on AgriLink</span>
+</div>
+<span class="text-primary font-bold">20%</span>
+</div>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-2.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 20%"></div>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-end">
+<div class="flex flex-col">
+<span class="font-semibold text-slate-800 dark:text-slate-200">Data Completeness</span>
+<span class="text-xs text-slate-500 dark:text-slate-400 italic">Soil &amp; weather data connected</span>
+</div>
+<span class="text-primary font-bold">10%</span>
+</div>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-2.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 10%"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="p-6 bg-primary/5 dark:bg-primary/10 mt-4 mx-4 rounded-xl border border-primary/10">
+<h2 class="text-lg font-bold mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">lightbulb</span>
+                    Tips to Improve
+                </h2>
+<div class="space-y-4">
+<div class="flex gap-4 p-3 bg-white dark:bg-slate-800 rounded-lg shadow-sm">
+<div class="bg-primary/20 p-2 rounded-lg self-start">
+<span class="material-symbols-outlined text-primary text-xl">sensors</span>
+</div>
+<div class="flex flex-col">
+<span class="font-semibold text-sm">Connect more sensors</span>
+<span class="text-xs text-slate-500 dark:text-slate-400 mt-1">Real-time moisture data increases score reliability.</span>
+</div>
+</div>
+<div class="flex gap-4 p-3 bg-white dark:bg-slate-800 rounded-lg shadow-sm">
+<div class="bg-primary/20 p-2 rounded-lg self-start">
+<span class="material-symbols-outlined text-primary text-xl">shopping_cart</span>
+</div>
+<div class="flex flex-col">
+<span class="font-semibold text-sm">Sell via AgriLink</span>
+<span class="text-xs text-slate-500 dark:text-slate-400 mt-1">Transacting through our marketplace improves your score by 15 points.</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-6 bg-primary text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/30 active:scale-95 transition-transform">
+                    View Financial Tips
+                </button>
+</section>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 max-w-md mx-auto flex border-t border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pb-3 pt-2 safe-area-bottom">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">account_balance</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Financing</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">speed</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Score</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Profile</p>
+</a>
+</nav>
+</div>
+</body></html>

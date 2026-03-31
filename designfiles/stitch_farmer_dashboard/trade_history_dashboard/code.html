@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AgriLink AI - Trade History</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-tab {
+            border-bottom: 3px solid #136dec;
+            color: #136dec;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="max-w-md mx-auto min-h-screen flex flex-col bg-white dark:bg-slate-900 shadow-xl overflow-hidden relative">
+<!-- Header -->
+<header class="flex items-center px-4 py-4 justify-between border-b border-slate-200 dark:border-slate-800 sticky top-0 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md z-10">
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">analytics</span>
+</div>
+<div>
+<h1 class="text-lg font-bold leading-tight">Trade History</h1>
+<p class="text-xs text-slate-500">AgriLink AI Professional</p>
+</div>
+</div>
+<button class="size-10 flex items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+</header>
+<!-- Tabs -->
+<div class="bg-white dark:bg-slate-900 px-4">
+<div class="flex border-b border-slate-100 dark:border-slate-800">
+<button class="flex-1 py-4 text-sm font-bold active-tab">All</button>
+<button class="flex-1 py-4 text-sm font-bold text-slate-500 hover:text-primary transition-colors">Ongoing</button>
+<button class="flex-1 py-4 text-sm font-bold text-slate-500 hover:text-primary transition-colors">Completed</button>
+</div>
+</div>
+<!-- Scrollable Content -->
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Summary Stats -->
+<div class="grid grid-cols-1 gap-4 p-4">
+<div class="flex flex-wrap gap-4">
+<div class="flex min-w-[140px] flex-1 flex-col gap-2 rounded-xl p-5 border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800/50 shadow-sm">
+<div class="flex items-center gap-2 text-slate-500">
+<span class="material-symbols-outlined text-sm">scale</span>
+<p class="text-sm font-medium">Total Volume</p>
+</div>
+<p class="text-2xl font-bold tracking-tight">450 Tons</p>
+<div class="flex items-center gap-1 text-emerald-600 dark:text-emerald-400 text-xs font-bold">
+<span class="material-symbols-outlined text-xs">trending_up</span>
+<span>+5.2%</span>
+</div>
+</div>
+<div class="flex min-w-[140px] flex-1 flex-col gap-2 rounded-xl p-5 border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800/50 shadow-sm">
+<div class="flex items-center gap-2 text-slate-500">
+<span class="material-symbols-outlined text-sm">payments</span>
+<p class="text-sm font-medium">Total Revenue</p>
+</div>
+<p class="text-2xl font-bold tracking-tight">$125,000</p>
+<div class="flex items-center gap-1 text-emerald-600 dark:text-emerald-400 text-xs font-bold">
+<span class="material-symbols-outlined text-xs">trending_up</span>
+<span>+12.4%</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 rounded-xl bg-primary text-white shadow-lg shadow-primary/20">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-full bg-white/20 flex items-center justify-center">
+<span class="material-symbols-outlined">sync_alt</span>
+</div>
+<div>
+<p class="text-sm opacity-90 font-medium">Active Trades</p>
+<p class="text-2xl font-bold">12 Active</p>
+</div>
+</div>
+<span class="material-symbols-outlined opacity-50">arrow_forward_ios</span>
+</div>
+</div>
+<!-- Recent Activity Header -->
+<div class="px-4 py-2 flex items-center justify-between">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold tracking-tight">Trade Activity</h3>
+<button class="text-primary text-xs font-bold flex items-center gap-1">
+                    FILTERS <span class="material-symbols-outlined text-sm">filter_list</span>
+</button>
+</div>
+<!-- Trade Cards -->
+<div class="px-4 space-y-4 pb-4">
+<!-- Card 1: Completed -->
+<div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800 hover:border-primary/50 transition-all cursor-pointer group">
+<div class="flex justify-between items-start mb-3">
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">GreenHarvest Exports</h4>
+<p class="text-xs text-slate-500">Transaction ID: #AG-88219</p>
+</div>
+<span class="px-2 py-1 rounded bg-emerald-100 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400 text-[10px] font-bold uppercase tracking-wider">Completed</span>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<div class="size-10 rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Close up of yellow maize kernels" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7nhn56cuzje3D-XO79-QjgNk43o96CvcKz2M9z0jgZlMJY4g4uBwFo_UjtRQTV_hIsrr4vRm46eQ5InE6wNUGtqfBTTymKX_cnOaBkdERQcf9N6cY01KO4tZeAyN5jNU7ZRAQsg_TjUwj9A9vPwrPWYLsn77C-axmQSN8Qeurn73XGE4WQCOedxPJl_fFqpK7dSJZyQ5FPlqLdV6BR9Qc-CP75NFqUdvjXbbQfS72oWzWqR-NXbpm4xRfTl2Hu1KiPrtMT-bV9Lk9"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold">50 Tons Yellow Maize</p>
+<p class="text-xs text-slate-500">Oct 24, 2023 • Bulk Shipment</p>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-slate-900 dark:text-white">$14,500</p>
+<p class="text-[10px] text-slate-400 font-medium uppercase">Total Value</p>
+</div>
+</div>
+<div class="flex border-t border-slate-100 dark:border-slate-700 pt-3 gap-2">
+<button class="flex-1 py-2 text-[11px] font-bold border border-slate-200 dark:border-slate-700 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-700">INVOICE</button>
+<button class="flex-1 py-2 text-[11px] font-bold bg-primary/10 text-primary rounded-lg hover:bg-primary/20">RE-ORDER</button>
+</div>
+</div>
+<!-- Card 2: In Progress -->
+<div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800 hover:border-primary/50 transition-all cursor-pointer group">
+<div class="flex justify-between items-start mb-3">
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">AgroVantage Logistics</h4>
+<p class="text-xs text-slate-500">Transaction ID: #AG-88102</p>
+</div>
+<span class="px-2 py-1 rounded bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 text-[10px] font-bold uppercase tracking-wider">In Progress</span>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<div class="size-10 rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Freshly harvested soybeans in a container" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4aRuMXXUxWelE_gTYumoQ26sEwGVoPQzAhqnUVyBwt_OK-AAJ5uGQSG-8pjNXoEjC4H-Ce9xV1dapQAdsIl8dM8FsjASHTUXyjldSdpqIOPN4tsepfkz_9OF9NURHWJqbC99nxCpxFC7YjzCtA94NcJ_2_RhJ3nQ3bNo-UrJvQU9dakhYZHJ7rc2wB4pr3DU9i25Os-4gt16dMchx9g72bljIDp5KJMUnr82EzLJCglmpjYwyuxvIpun7NDk8Qfud2j4jpMWtq_BS"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold">120 Tons Soya Beans</p>
+<p class="text-xs text-slate-500">Oct 26, 2023 • Transit</p>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-slate-900 dark:text-white">$32,200</p>
+<p class="text-[10px] text-slate-400 font-medium uppercase">Total Value</p>
+</div>
+</div>
+<div class="flex items-center gap-2 bg-slate-50 dark:bg-slate-700/50 p-2 rounded-lg mb-3">
+<span class="material-symbols-outlined text-blue-500 text-sm">local_shipping</span>
+<span class="text-[11px] font-medium">Expected delivery: Tomorrow, 14:00</span>
+</div>
+<div class="flex border-t border-slate-100 dark:border-slate-700 pt-3 gap-2">
+<button class="flex-1 py-2 text-[11px] font-bold bg-primary text-white rounded-lg hover:bg-primary/90">TRACK ORDER</button>
+</div>
+</div>
+<!-- Card 3: Pending Payment -->
+<div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800 hover:border-primary/50 transition-all cursor-pointer group">
+<div class="flex justify-between items-start mb-3">
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white group-hover:text-primary transition-colors">BioSeed Industries</h4>
+<p class="text-xs text-slate-500">Transaction ID: #AG-87994</p>
+</div>
+<span class="px-2 py-1 rounded bg-amber-100 dark:bg-amber-900/30 text-amber-600 dark:text-amber-400 text-[10px] font-bold uppercase tracking-wider">Pending Payment</span>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<div class="size-10 rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Bags of organic wheat flour" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO3k_taay0tEOU3gJFg8V5lYsXh7f8ulPy3gbSJl2DUAzdSSV00AtPgQ0wve8D90pzU3QPXxqqsj2-p1LONy5ItXstVgJp0jZyEQpEk2-8i1W7es_tMYkHJbJEJIs3-5skpiv-GhurbVn8xFPHS5Sy81PcKTXShrKlSfoqfCkDNDm-FtX0kZYCsEyRY1gM7zbPXI4qL0EhM0IoG2BeZ6LMFyKvTGO04-mRQHpovEA3Af_TEdjxaVB_cvD_1IB1YhWkU_Alk9ZA2xTt"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold">25 Tons Organic Wheat</p>
+<p class="text-xs text-slate-500">Oct 21, 2023 • Warehouse Picked</p>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-slate-900 dark:text-white">$8,900</p>
+<p class="text-[10px] text-slate-400 font-medium uppercase">Total Value</p>
+</div>
+</div>
+</div>
+<!-- Card 4: Cancelled -->
+<div class="p-4 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800 opacity-70 cursor-pointer">
+<div class="flex justify-between items-start mb-3">
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white">EcoFarm Supplies</h4>
+<p class="text-xs text-slate-500">Transaction ID: #AG-87550</p>
+</div>
+<span class="px-2 py-1 rounded bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-400 text-[10px] font-bold uppercase tracking-wider">Cancelled</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="size-10 rounded-lg overflow-hidden flex-shrink-0 grayscale">
+<img class="w-full h-full object-cover" data-alt="Stacked crates of ripe tomatoes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBggtvh-cMvwlr5Kg4jq9dCbn3H4b7bK_4EZOTQJU6-Y_FybM3N4rl5BRIqZ2Un4Vc-A6cFaR5VffnjV8CLPNgGWXKKW56TBnfNH5JVtXVWsQNB-KByA0lTM0R1dQztE3RQt_aHGA12U3SFk5SkZC5lr49-ubtsGvBfiU3VYDSwqayee3AFB3cBjo3ubAK8E_YpAPAW5CWyjI_7vcDg2gJPenW6EgBqNKSRXDfDnN_ePWJ6elY_ka8OgS5TXH8VIF7Rx422bY7fSmir"/>
+</div>
+<div class="flex-1">
+<p class="text-sm font-semibold">15 Tons Tomatoes</p>
+<p class="text-xs text-slate-500">Oct 15, 2023 • Quality Rejection</p>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-slate-400">$4,200</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="absolute bottom-0 w-full bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-2 py-2 flex items-center justify-around z-20 shadow-[0_-4px_10px_rgba(0,0,0,0.05)]">
+<a class="flex flex-col items-center gap-1 p-2 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span class="text-[10px] font-medium">Market</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-primary" href="#">
+<div class="relative">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">handshake</span>
+<span class="absolute -top-1 -right-1 size-2 bg-primary rounded-full border-2 border-white dark:border-slate-900"></span>
+</div>
+<span class="text-[10px] font-bold">Trades</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="text-[10px] font-medium">Storage</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>

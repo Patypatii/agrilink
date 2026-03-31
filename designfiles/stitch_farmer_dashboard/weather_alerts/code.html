@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Weather Alerts - AgroSmart Pro</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col max-w-md mx-auto bg-white dark:bg-background-dark shadow-xl overflow-x-hidden">
+<!-- Header -->
+<div class="sticky top-0 z-10 flex items-center bg-white/80 dark:bg-background-dark/80 backdrop-blur-md p-4 border-b border-slate-200 dark:border-slate-800 justify-between">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Weather Alerts</h2>
+<div class="flex size-10 items-center justify-end">
+<button class="flex items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 p-2">
+<span class="material-symbols-outlined">tune</span>
+</button>
+</div>
+</div>
+<!-- Main Content -->
+<div class="flex-1 overflow-y-auto">
+<!-- Active Alerts Section -->
+<div class="px-4 pt-6 pb-2">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">Active Alerts</h2>
+<span class="px-2 py-1 bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400 text-xs font-bold rounded uppercase tracking-wider">2 Critical</span>
+</div>
+<div class="space-y-3">
+<!-- Alert Item 1 -->
+<div class="group flex items-center gap-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 rounded-xl shadow-sm hover:border-primary transition-colors cursor-pointer">
+<div class="flex items-center justify-center rounded-xl bg-red-50 dark:bg-red-900/20 text-red-600 dark:text-red-400 shrink-0 size-14">
+<span class="material-symbols-outlined !text-3xl">ac_unit</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<div class="flex items-center gap-2 mb-0.5">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-none">Frost Warning</p>
+<span class="size-2 rounded-full bg-red-500 animate-pulse"></span>
+</div>
+<p class="text-red-600 dark:text-red-400 text-xs font-semibold mb-1 uppercase tracking-tighter">Critical Severity</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal line-clamp-1 leading-snug">Temperature dropping to -3°C. Protect citrus crops immediately.</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">chevron_right</span>
+</div>
+<!-- Alert Item 2 -->
+<div class="group flex items-center gap-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 rounded-xl shadow-sm hover:border-primary transition-colors cursor-pointer">
+<div class="flex items-center justify-center rounded-xl bg-orange-50 dark:bg-orange-900/20 text-orange-600 dark:text-orange-400 shrink-0 size-14">
+<span class="material-symbols-outlined !text-3xl">rainy</span>
+</div>
+<div class="flex flex-1 flex-col justify-center">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-none mb-0.5">Heavy Rain Alert</p>
+<p class="text-orange-600 dark:text-orange-400 text-xs font-semibold mb-1 uppercase tracking-tighter">High Severity</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal line-clamp-1 leading-snug">50mm precipitation expected within 24h. Check drainage systems.</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Summary Stats (Mini Card) -->
+<div class="px-4 py-6">
+<div class="bg-primary/5 dark:bg-primary/10 border border-primary/20 rounded-2xl p-4 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-slate-500 dark:text-slate-400 text-xs font-medium">Weekly Risk Level</span>
+<span class="text-primary text-xl font-bold">Moderate</span>
+</div>
+<div class="flex -space-x-2">
+<div class="size-8 rounded-full bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center text-orange-600 border-2 border-white dark:border-background-dark">
+<span class="material-symbols-outlined text-sm">thermostat</span>
+</div>
+<div class="size-8 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-600 border-2 border-white dark:border-background-dark">
+<span class="material-symbols-outlined text-sm">water_drop</span>
+</div>
+<div class="size-8 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center text-slate-600 dark:text-slate-300 border-2 border-white dark:border-background-dark font-bold text-[10px]">
+                            +3
+                        </div>
+</div>
+</div>
+</div>
+<!-- Historical Alerts Section -->
+<div class="px-4 pb-24">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold tracking-tight">Recent History</h2>
+<button class="text-primary text-sm font-semibold">View All</button>
+</div>
+<div class="space-y-1">
+<!-- History Item 1 -->
+<div class="flex items-center gap-4 py-3 border-b border-slate-100 dark:border-slate-800/50">
+<div class="size-10 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-500 shrink-0">
+<span class="material-symbols-outlined">air</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold truncate">High Wind Gusts</p>
+<span class="text-slate-400 text-[10px] font-medium whitespace-nowrap ml-2">Yesterday</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Resolved • 45 km/h recorded in sector 4</p>
+</div>
+</div>
+<!-- History Item 2 -->
+<div class="flex items-center gap-4 py-3 border-b border-slate-100 dark:border-slate-800/50">
+<div class="size-10 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-500 shrink-0">
+<span class="material-symbols-outlined">wb_sunny</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold truncate">Excessive Heat</p>
+<span class="text-slate-400 text-[10px] font-medium whitespace-nowrap ml-2">2 days ago</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Resolved • Increased irrigation applied</p>
+</div>
+</div>
+<!-- History Item 3 -->
+<div class="flex items-center gap-4 py-3 border-b border-slate-100 dark:border-slate-800/50">
+<div class="size-10 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-500 shrink-0">
+<span class="material-symbols-outlined">thunderstorm</span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<p class="text-slate-900 dark:text-slate-100 text-sm font-semibold truncate">Storm Warning</p>
+<span class="text-slate-400 text-[10px] font-medium whitespace-nowrap ml-2">Apr 12</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Resolved • Minor hail damage reported</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 mx-auto max-w-md bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 flex items-center justify-around px-4 pb-6 pt-3">
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<p class="text-[10px] font-medium uppercase tracking-widest">Dashboard</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-1">notifications</span>
+<p class="text-[10px] font-bold uppercase tracking-widest">Alerts</p>
+</a>
+<div class="relative -top-6">
+<button class="bg-primary text-white size-14 rounded-full shadow-lg shadow-primary/40 flex items-center justify-center border-4 border-white dark:border-slate-950">
+<span class="material-symbols-outlined !text-3xl">add</span>
+</button>
+</div>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">potted_plant</span>
+<p class="text-[10px] font-medium uppercase tracking-widest">Crops</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-[10px] font-medium uppercase tracking-widest">Settings</p>
+</a>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AgriLink AI Marketplace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 px-4 py-3 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-primary/10 p-2 rounded-lg text-primary">
+<span class="material-symbols-outlined">agriculture</span>
+</div>
+<h1 class="text-xl font-bold tracking-tight">AgriLink AI</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="size-9 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="User profile avatar of a farmer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm_BuWb8bsTtAGxGGA5BrwynzLDLlNQivsaf1BpVW7c-xEN6noheoo55kM7n_RfrAIMMmRZtqSIChaGKUsgo0CCVQcmf3FzSohF1g9746APAg769sZ1I2QvO4Kc1QsscxdhQuD8do0jCsd2LluaE2ptPpYHRnw0LICkVrEHbfjU0OoZ2J_tLfw5z0MTxycv7ANB15H3gym4_vNohdN8v4oHkr-DaTTtQbnYCKBew6LrWogGCQZgwhM7r5C3bNk42F3q72U2x8gYgDV"/>
+</div>
+</div>
+</header>
+<main class="max-w-md mx-auto pb-24">
+<!-- Search Bar -->
+<div class="px-4 py-4">
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-primary">search</span>
+<input class="w-full pl-10 pr-4 py-3 bg-white dark:bg-slate-800 border-none rounded-xl shadow-sm focus:ring-2 focus:ring-primary/50 placeholder:text-slate-400 text-sm" placeholder="Search crops, buyers, or locations" type="text"/>
+</div>
+</div>
+<!-- Call to Action -->
+<div class="px-4 pb-6">
+<button class="w-full bg-primary hover:bg-primary/90 text-white py-4 rounded-xl font-bold flex items-center justify-center gap-2 shadow-lg shadow-primary/20 transition-all active:scale-95">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+                Sell My Harvest
+            </button>
+</div>
+<!-- Trending Prices Section -->
+<section class="mb-8">
+<div class="px-4 flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold">Trending Market Prices</h2>
+<button class="text-primary text-sm font-semibold">View All</button>
+</div>
+<div class="flex overflow-x-auto gap-4 px-4 pb-4 no-scrollbar">
+<!-- Maize Card -->
+<div class="min-w-[280px] bg-white dark:bg-slate-800 p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Maize (90kg bag)</p>
+<h3 class="text-2xl font-bold mt-1">$24.50</h3>
+</div>
+<span class="bg-emerald-100 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400 text-xs font-bold px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">trending_up</span> 2.4%
+                        </span>
+</div>
+<div class="h-24 w-full">
+<svg class="w-full h-full overflow-visible" viewbox="0 0 100 40">
+<path d="M0,35 Q10,30 20,32 T40,20 T60,25 T80,10 T100,5" fill="none" stroke="#10b981" stroke-width="2" vector-effect="non-scaling-stroke"></path>
+<path d="M0,35 Q10,30 20,32 T40,20 T60,25 T80,10 T100,5 V40 H0 Z" fill="url(#grad1)"></path>
+<defs>
+<lineargradient id="grad1" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" style="stop-color:#10b981;stop-opacity:0.2"></stop>
+<stop offset="100%" style="stop-color:#10b981;stop-opacity:0"></stop>
+</lineargradient>
+</defs>
+</svg>
+</div>
+</div>
+<!-- Soybeans Card -->
+<div class="min-w-[280px] bg-white dark:bg-slate-800 p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Soybeans (Metric Ton)</p>
+<h3 class="text-2xl font-bold mt-1">$420.00</h3>
+</div>
+<span class="bg-rose-100 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 text-xs font-bold px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">trending_down</span> 1.2%
+                        </span>
+</div>
+<div class="h-24 w-full">
+<svg class="w-full h-full overflow-visible" viewbox="0 0 100 40">
+<path d="M0,10 Q20,15 40,8 T60,25 T80,18 T100,35" fill="none" stroke="#f43f5e" stroke-width="2" vector-effect="non-scaling-stroke"></path>
+<path d="M0,10 Q20,15 40,8 T60,25 T80,18 T100,35 V40 H0 Z" fill="url(#grad2)"></path>
+<defs>
+<lineargradient id="grad2" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" style="stop-color:#f43f5e;stop-opacity:0.2"></stop>
+<stop offset="100%" style="stop-color:#f43f5e;stop-opacity:0"></stop>
+</lineargradient>
+</defs>
+</svg>
+</div>
+</div>
+<!-- Coffee Card -->
+<div class="min-w-[280px] bg-white dark:bg-slate-800 p-5 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Arabica Coffee (kg)</p>
+<h3 class="text-2xl font-bold mt-1">$3.15</h3>
+</div>
+<span class="bg-emerald-100 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400 text-xs font-bold px-2 py-1 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">trending_up</span> 0.8%
+                        </span>
+</div>
+<div class="h-24 w-full">
+<svg class="w-full h-full overflow-visible" viewbox="0 0 100 40">
+<path d="M0,30 Q20,25 40,28 T60,15 T80,20 T100,10" fill="none" stroke="#10b981" stroke-width="2" vector-effect="non-scaling-stroke"></path>
+<path d="M0,30 Q20,25 40,28 T60,15 T80,20 T100,10 V40 H0 Z" fill="url(#grad1)"></path>
+</svg>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Buyers Section -->
+<section class="px-4 mb-8">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold">Featured Buyers</h2>
+<button class="text-primary text-sm font-semibold">View Map</button>
+</div>
+<div class="space-y-4">
+<!-- Buyer 1 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800 p-4 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="size-16 rounded-xl overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Logistics warehouse and trucks background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi9eNEeWta0m7DynqtScCzp31Xwf8vLdBuR21Z0gPOL3XM4QFgar3SX8XH9bEkUx8kG77I0GI18Ps1O1T2NyTiul_RqEpfdaj1D-ARatONQt1C5WRJ-sppbKJD4Z3ySuwPPsYNa8xpRGXj1fwEpzBmURROivCyO4SNIHrK-MMn7vP2ijT62Lj7xqR2PmcjTm_k6EdtIVl7b7cUtavG8wXralIE-iuV9DFHZo8pv-n-CkwEpDTHE_EOACIzaUCDqKDUypXcosAfULBo"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-slate-900 dark:text-white">Global Grains Ltd.</h4>
+<div class="flex items-center gap-0.5 text-amber-500">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="text-xs font-bold">4.9</span>
+</div>
+</div>
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-2">High volume: Maize, Wheat, Soybeans</p>
+<div class="flex items-center gap-2">
+<span class="text-[10px] px-2 py-0.5 bg-primary/10 text-primary rounded-full font-bold">VERIFIED</span>
+<span class="text-[10px] text-slate-400">2.4km away</span>
+</div>
+</div>
+</div>
+<!-- Buyer 2 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800 p-4 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="size-16 rounded-xl overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Coffee beans and specialized roastery" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDK6HHhqiBXT9SnECvyJXYLB1-Cmx8TELvNgT8kYnjVgX9LcOSa8qjT7QqdaM20VAuFlcjKcPkUuB45I8_gF6twmnJcwYCEWXc8p0OGiV1yw0zyZ-XRzkK-LNrjVbkMXg922K8QcsH7cdaRaBMonG2K4YUnASWSac8KxNr9nM9Pu-_HEIS-111-HFgR8vG0ClheK4xr7h39Le4pIKxrq_G3eKFcSh_1rtBARuS_THpJGszosEflKWvoeVqheRxphSdHPht4t817kx-H"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-slate-900 dark:text-white">Premium Roast Co.</h4>
+<div class="flex items-center gap-0.5 text-amber-500">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="text-xs font-bold">4.7</span>
+</div>
+</div>
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-2">Specialty: Coffee, Cocoa</p>
+<div class="flex items-center gap-2">
+<span class="text-[10px] px-2 py-0.5 bg-primary/10 text-primary rounded-full font-bold">TOP PAYER</span>
+<span class="text-[10px] text-slate-400">8.1km away</span>
+</div>
+</div>
+</div>
+<!-- Buyer 3 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800 p-4 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800">
+<div class="size-16 rounded-xl overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Sustainable farm produce box" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVRGTa8SVEnXr2vv0cJvVzsPyWRl6Aafcuxq7IBvEFd-mRVCxI-Z9Gx0xsC29wVLEHxCcc_C8fPyRiSlJdI2vcOk0OT8TEDv8HeTkjzRLawPwlXqzGfVA10fNZmT7ZB93Y2VSx7LNXYgZuWqGEXYLjtk1nf1_BDxQB6yO17IjNY_c8NVNl4Ib3SeCO-xijxX7Bad4vGotaOVyITFgk1HzieyZ87w4ab8k2CVdVxM8N_3wurAQ5WpqPjtZz9M1_d9jmAnYVNtD42ZuA"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-slate-900 dark:text-white">Eco Harvest Hub</h4>
+<div class="flex items-center gap-0.5 text-amber-500">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="text-xs font-bold">4.8</span>
+</div>
+</div>
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-2">Focus: Organic Produce, Legumes</p>
+<div class="flex items-center gap-2">
+<span class="text-[10px] px-2 py-0.5 bg-primary/10 text-primary rounded-full font-bold">VERIFIED</span>
+<span class="text-[10px] text-slate-400">12km away</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Insights Card -->
+<section class="px-4">
+<div class="bg-gradient-to-br from-slate-900 to-slate-800 text-white p-6 rounded-2xl shadow-xl overflow-hidden relative">
+<div class="relative z-10">
+<h3 class="text-lg font-bold mb-1">AI Harvest Advisor</h3>
+<p class="text-slate-300 text-xs mb-4">Based on current market trends and weather patterns in your region.</p>
+<div class="flex items-center gap-3 bg-white/10 p-3 rounded-xl backdrop-blur-sm">
+<span class="material-symbols-outlined text-primary">lightbulb</span>
+<p class="text-sm font-medium">"Wait 2 more days to sell Maize. Prices are expected to peak due to supply shortages."</p>
+</div>
+</div>
+<!-- Decorative Circle -->
+<div class="absolute -right-8 -top-8 size-32 bg-primary/20 rounded-full blur-3xl"></div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-6 py-3 pb-6 flex justify-between items-center z-50 max-w-md mx-auto">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span class="text-[10px] font-bold">Market</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">handshake</span>
+<span class="text-[10px] font-bold">Buyers</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">eco</span>
+<span class="text-[10px] font-bold">My Crops</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold">Profile</span>
+</a>
+</nav>
+</body></html>

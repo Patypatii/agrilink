@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#136dec",
+                "background-light": "#f6f7f8",
+                "background-dark": "#101822",
+              },
+              fontFamily: {
+                "display": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<title>Voice Interaction History - AgriLink AI</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<!-- Header -->
+<header class="flex items-center bg-white dark:bg-slate-900 p-4 border-b border-slate-200 dark:border-slate-800 shrink-0">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h1 class="text-lg font-bold leading-tight flex-1 ml-2">Voice History</h1>
+<div class="flex items-center gap-2">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</header>
+<!-- Tabs -->
+<div class="bg-white dark:bg-slate-900 shrink-0">
+<div class="flex border-b border-slate-200 dark:border-slate-800 px-4 gap-8">
+<a class="flex flex-col items-center justify-center border-b-2 border-primary text-primary pb-3 pt-4" href="#">
+<p class="text-sm font-bold leading-normal">All Recordings</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-slate-500 dark:text-slate-400 pb-3 pt-4 hover:text-slate-700 dark:hover:text-slate-200" href="#">
+<p class="text-sm font-bold leading-normal">Favorites</p>
+</a>
+</div>
+</div>
+<!-- Content Area -->
+<main class="flex-1 overflow-y-auto p-4 space-y-6">
+<!-- Date Section -->
+<section>
+<h3 class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider mb-3">Today</h3>
+<div class="space-y-3">
+<!-- Entry Card -->
+<div class="bg-white dark:bg-slate-900 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="bg-primary/10 text-primary flex items-center justify-center rounded-full size-10">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+</div>
+<div>
+<p class="text-base font-semibold">"Price of Yellow Maize today"</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">10:30 AM • 0:12s</p>
+</div>
+</div>
+<button class="flex items-center justify-center rounded-full size-10 bg-primary text-white shadow-md shadow-primary/20 hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">play_arrow</span>
+</button>
+</div>
+<div class="bg-slate-50 dark:bg-slate-800/50 rounded-lg p-3 border-l-4 border-primary/50">
+<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed italic">
+                                "The current market price for Yellow Maize is ₹2,400 per quintal, up 2% from yesterday."
+                            </p>
+</div>
+</div>
+<!-- Entry Card -->
+<div class="bg-white dark:bg-slate-900 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="bg-primary/10 text-primary flex items-center justify-center rounded-full size-10">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+</div>
+<div>
+<p class="text-base font-semibold">"Best fertilizer for tomatoes?"</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">08:15 AM • 0:08s</p>
+</div>
+</div>
+<button class="flex items-center justify-center rounded-full size-10 bg-primary text-white shadow-md shadow-primary/20">
+<span class="material-symbols-outlined text-[20px]">play_arrow</span>
+</button>
+</div>
+<div class="bg-slate-50 dark:bg-slate-800/50 rounded-lg p-3 border-l-4 border-primary/50">
+<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed italic">
+                                "For tomatoes, a balanced 10-10-10 fertilizer or one higher in phosphorus (like 5-10-10) is recommended."
+                            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Date Section -->
+<section>
+<h3 class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider mb-3">Yesterday</h3>
+<div class="space-y-3">
+<!-- Entry Card -->
+<div class="bg-white dark:bg-slate-900 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center rounded-full size-10">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+</div>
+<div>
+<p class="text-base font-semibold">"Weather forecast for Punjab"</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Yesterday, 04:45 PM • 0:05s</p>
+</div>
+</div>
+<button class="flex items-center justify-center rounded-full size-10 bg-primary text-white shadow-md shadow-primary/20">
+<span class="material-symbols-outlined text-[20px]">play_arrow</span>
+</button>
+</div>
+<div class="bg-slate-50 dark:bg-slate-800/50 rounded-lg p-3 border-l-4 border-primary/50">
+<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed italic">
+                                "Expect light showers tomorrow morning with temperatures between 22°C and 31°C."
+                            </p>
+</div>
+</div>
+<!-- Entry Card -->
+<div class="bg-white dark:bg-slate-900 rounded-xl p-4 shadow-sm border border-slate-100 dark:border-slate-800 flex flex-col gap-3">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center rounded-full size-10">
+<span class="material-symbols-outlined text-[20px]">mic</span>
+</div>
+<div>
+<p class="text-base font-semibold">"Sowing period for Wheat"</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Yesterday, 11:20 AM • 0:10s</p>
+</div>
+</div>
+<button class="flex items-center justify-center rounded-full size-10 bg-primary text-white shadow-md shadow-primary/20">
+<span class="material-symbols-outlined text-[20px]">play_arrow</span>
+</button>
+</div>
+<div class="bg-slate-50 dark:bg-slate-800/50 rounded-lg p-3 border-l-4 border-primary/50">
+<p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed italic">
+                                "The ideal sowing time for wheat in your region is from the first week of November to the end of December."
+                            </p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="shrink-0 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-4 pb-6 pt-2">
+<div class="flex justify-between items-center max-w-lg mx-auto">
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-medium">Market</span>
+</a>
+<div class="relative -top-6">
+<button class="flex items-center justify-center rounded-full size-14 bg-primary text-white shadow-lg shadow-primary/40 ring-4 ring-white dark:ring-background-dark">
+<span class="material-symbols-outlined text-[32px]">mic</span>
+</button>
+</div>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="text-[10px] font-bold">History</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Recording Field Note - AgriLink AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#136dec",
+                "background-light": "#f6f7f8",
+                "background-dark": "#101822",
+              },
+              fontFamily: {
+                "display": ["Inter", "sans-serif"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        .waveform-bar {
+            width: 4px;
+            background-color: #136dec;
+            border-radius: 2px;
+            margin: 0 2px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col items-center justify-center p-4">
+<div class="w-full max-w-md bg-white dark:bg-slate-900 shadow-xl rounded-xl overflow-hidden flex flex-col min-h-[600px]">
+<!-- Header -->
+<div class="flex items-center p-4 border-b border-slate-100 dark:border-slate-800">
+<button class="text-slate-600 dark:text-slate-400 p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined block">close</span>
+</button>
+<h1 class="flex-1 text-center font-bold text-lg text-slate-900 dark:text-white mr-8">Recording Field Note</h1>
+</div>
+<!-- Main Content -->
+<div class="flex-1 flex flex-col items-center justify-between p-8">
+<!-- Status and Visualization -->
+<div class="w-full text-center space-y-6">
+<div class="space-y-2">
+<h2 class="text-primary font-semibold tracking-wide uppercase text-sm">AgriLink AI Listening</h2>
+<p class="text-3xl font-bold text-slate-900 dark:text-white">Listening...</p>
+</div>
+<!-- Animated Mic Visualizer Placeholder -->
+<div class="relative flex items-center justify-center py-10">
+<!-- Pulsating circles background effect -->
+<div class="absolute w-40 h-40 bg-primary/10 rounded-full animate-pulse"></div>
+<div class="absolute w-56 h-56 bg-primary/5 rounded-full animate-pulse" style="animation-delay: 0.5s;"></div>
+<!-- Main Button -->
+<div class="relative z-10 w-32 h-32 bg-primary rounded-full flex items-center justify-center shadow-lg shadow-primary/30">
+<span class="material-symbols-outlined text-white text-5xl">mic</span>
+</div>
+</div>
+<!-- Waveform Visualizer simulation -->
+<div class="flex items-end justify-center h-12 w-full px-12">
+<div class="waveform-bar h-4"></div>
+<div class="waveform-bar h-8"></div>
+<div class="waveform-bar h-6"></div>
+<div class="waveform-bar h-10"></div>
+<div class="waveform-bar h-12"></div>
+<div class="waveform-bar h-7"></div>
+<div class="waveform-bar h-9"></div>
+<div class="waveform-bar h-5"></div>
+<div class="waveform-bar h-11"></div>
+<div class="waveform-bar h-4"></div>
+<div class="waveform-bar h-8"></div>
+<div class="waveform-bar h-6"></div>
+</div>
+</div>
+<!-- Real-time Transcription -->
+<div class="w-full bg-slate-50 dark:bg-slate-800/50 rounded-xl p-6 border border-slate-100 dark:border-slate-800 italic">
+<p class="text-slate-700 dark:text-slate-300 text-lg leading-relaxed text-center">
+                    "Noticed some yellowing on the maize leaves in sector B..."
+                </p>
+</div>
+</div>
+<!-- Controls Footer -->
+<div class="p-6 space-y-3 bg-white dark:bg-slate-900 border-t border-slate-100 dark:border-slate-800">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-lg flex items-center justify-center gap-2 transition-all shadow-md active:scale-[0.98]">
+<span class="material-symbols-outlined">stop_circle</span>
+<span>Stop Recording</span>
+</button>
+<button class="w-full bg-transparent hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 font-semibold py-3 rounded-lg transition-colors">
+                Cancel
+            </button>
+</div>
+<!-- Metadata / Tip -->
+<div class="px-6 pb-6 text-center">
+<p class="text-xs text-slate-400 dark:text-slate-500 uppercase tracking-widest font-medium">
+                Recording will automatically sync to Sector B Logs
+            </p>
+</div>
+</div>
+</body></html>

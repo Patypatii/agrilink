@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Weather Alert Detail - AgriGuard AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Header Navigation -->
+<header class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-icons leading-none">arrow_back</span>
+</button>
+<h1 class="text-lg font-semibold">Alert Details</h1>
+</div>
+<div class="flex items-center gap-3">
+<button class="bg-primary/10 text-primary p-2 rounded-full hover:bg-primary/20 transition-colors">
+<span class="material-icons leading-none">notifications_active</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-5xl mx-auto px-4 py-6 space-y-6">
+<!-- Emergency Banner Card -->
+<div class="bg-red-50 dark:bg-red-900/10 border border-red-200 dark:border-red-900/30 rounded-xl p-5 flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-start gap-4">
+<div class="bg-red-500 text-white p-3 rounded-xl shadow-lg shadow-red-500/20">
+<span class="material-icons text-3xl">warning</span>
+</div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="px-2 py-0.5 bg-red-500 text-white text-[10px] font-bold uppercase tracking-wider rounded">Critical</span>
+<span class="text-xs font-medium text-red-600 dark:text-red-400">ID: W-8829-FL</span>
+</div>
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white">Imminent Flash Flood</h2>
+<p class="text-slate-600 dark:text-slate-400">Rapid water rise expected due to heavy rainfall upstream.</p>
+</div>
+</div>
+<div class="flex flex-row md:flex-col items-center md:items-end justify-between md:justify-center border-t md:border-t-0 md:border-l border-red-200 dark:border-red-900/30 pt-4 md:pt-0 md:pl-6 gap-2">
+<span class="text-sm text-slate-500 dark:text-slate-400 font-medium uppercase tracking-tight">Estimated Arrival</span>
+<span class="text-3xl font-black text-red-600 dark:text-red-500">42<span class="text-lg font-bold ml-1">mins</span></span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+<!-- Left Column: Map and Area Info -->
+<div class="lg:col-span-2 space-y-6">
+<!-- Map Visualization -->
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
+<div class="p-4 border-b border-slate-200 dark:border-slate-800 flex justify-between items-center">
+<h3 class="font-semibold flex items-center gap-2">
+<span class="material-icons text-primary">map</span>
+                            Affected Zone Visualization
+                        </h3>
+<span class="text-xs text-slate-500">Updated 2m ago</span>
+</div>
+<div class="relative aspect-video bg-slate-100 dark:bg-slate-800">
+<img class="w-full h-full object-cover" data-alt="Aerial topographic map of farmland with red flood risk overlay" data-location="North Valley Farm Region" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQXVsULIlSdC3GtRmOc50ExNzC8TlJc7JgY-mrpLDLNMifAO7GVJTWV1DN4XfW4wYEzIBGPeZf0f_bKSOYdftPm6ilkJGXTgw6qH88eAzYSBhBhwTz8XGtF7OthKYBYIcwvwSvMHYw_m973dhLXal9Khg_gxCr_0qlzlPwVMWzF7p9_DKnKUdLF1Roqdd7w2W6yPPBIqlx-Q34KSo5bldXwa71ndiLHD8MQgcy7fHw4LFkw-Od9Iy2D6edr9wrz2qOSD8cPEYM1vT7"/>
+<!-- Map Overlay UI elements simulated -->
+<div class="absolute inset-0 bg-red-500/10 pointer-events-none"></div>
+<div class="absolute top-4 left-4 bg-white/90 dark:bg-slate-900/90 p-2 rounded-lg text-[10px] font-bold shadow-sm flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-red-500"></span> <span>High Risk Zone</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-orange-500"></span> <span>Warning Zone</span>
+</div>
+</div>
+</div>
+<div class="p-4 bg-slate-50 dark:bg-slate-800/50">
+<div class="flex flex-wrap gap-4 text-sm">
+<div class="flex items-center gap-2">
+<span class="material-icons text-slate-400 text-sm">location_on</span>
+<span class="text-slate-700 dark:text-slate-300">North Valley, Plots 4A - 12C</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-icons text-slate-400 text-sm">water_drop</span>
+<span class="text-slate-700 dark:text-slate-300">Expected 15cm accumulation</span>
+</div>
+</div>
+</div>
+</div>
+<!-- AI Recommendations -->
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<h3 class="font-bold text-lg flex items-center gap-2">
+<span class="material-icons text-primary">auto_awesome</span>
+                            AI Protective Actions
+                        </h3>
+<span class="text-xs bg-primary/10 text-primary px-3 py-1 rounded-full font-medium">Confidence: 94%</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Action 1 -->
+<div class="bg-white dark:bg-slate-900 p-5 rounded-xl border-l-4 border-l-primary border-y border-r border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between mb-3">
+<span class="material-icons text-primary">cleaning_services</span>
+<span class="text-[10px] font-bold bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded uppercase">Priority: High</span>
+</div>
+<h4 class="font-bold mb-2">Clear Drainage Channels</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Ensure all perimeter ditches are free of debris to maximize water runoff capacity away from crop roots.</p>
+</div>
+<!-- Action 2 -->
+<div class="bg-white dark:bg-slate-900 p-5 rounded-xl border-l-4 border-l-primary border-y border-r border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between mb-3">
+<span class="material-icons text-primary">conveyor_belt</span>
+<span class="text-[10px] font-bold bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded uppercase">Priority: Urgent</span>
+</div>
+<h4 class="font-bold mb-2">Relocate Harvested Crops</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Move all stored grain and harvested produce from the low-lying barn to Storage Silo B immediately.</p>
+</div>
+<!-- Action 3 -->
+<div class="bg-white dark:bg-slate-900 p-5 rounded-xl border-l-4 border-l-primary border-y border-r border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between mb-3">
+<span class="material-icons text-primary">power_off</span>
+<span class="text-[10px] font-bold bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded uppercase">Priority: Safety</span>
+</div>
+<h4 class="font-bold mb-2">Isolate Irrigation Power</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Remotely deactivate pump stations 3 and 4 to prevent electrical short-circuiting during peak surge.</p>
+</div>
+<!-- Action 4 -->
+<div class="bg-white dark:bg-slate-900 p-5 rounded-xl border-l-4 border-l-primary border-y border-r border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between mb-3">
+<span class="material-icons text-primary">fence</span>
+<span class="text-[10px] font-bold bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded uppercase">Priority: Asset</span>
+</div>
+<h4 class="font-bold mb-2">Secure Mobile Equipment</h4>
+<p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Anchor all portable greenhouse covers and relocate tractors to the North elevation garage.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Secondary Info & Actions -->
+<div class="space-y-6">
+<!-- Data Metrics -->
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+<h3 class="font-semibold mb-4 text-sm text-slate-500 dark:text-slate-400 uppercase tracking-wider">Live Sensor Data</h3>
+<div class="space-y-4">
+<div class="flex justify-between items-end border-b border-slate-100 dark:border-slate-800 pb-3">
+<span class="text-sm">River Level</span>
+<div class="text-right">
+<div class="font-bold text-red-500">+1.2m</div>
+<div class="text-[10px] text-slate-400 uppercase">Above Normal</div>
+</div>
+</div>
+<div class="flex justify-between items-end border-b border-slate-100 dark:border-slate-800 pb-3">
+<span class="text-sm">Precipitation Rate</span>
+<div class="text-right">
+<div class="font-bold text-slate-900 dark:text-white">45mm/hr</div>
+<div class="text-[10px] text-slate-400 uppercase">Heavy Storm</div>
+</div>
+</div>
+<div class="flex justify-between items-end">
+<span class="text-sm">Soil Saturation</span>
+<div class="text-right">
+<div class="font-bold text-slate-900 dark:text-white">92%</div>
+<div class="text-[10px] text-slate-400 uppercase">Critical Threshold</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Community & Sharing -->
+<div class="bg-primary/5 dark:bg-primary/10 rounded-xl border border-primary/20 p-5">
+<div class="flex items-center gap-3 mb-4">
+<div class="bg-primary text-white p-2 rounded-lg">
+<span class="material-icons">groups</span>
+</div>
+<div>
+<h4 class="font-bold text-primary">Community Impact</h4>
+<p class="text-xs text-slate-600 dark:text-slate-400">12 neighbors are also affected.</p>
+</div>
+</div>
+<p class="text-sm text-slate-700 dark:text-slate-300 mb-5 leading-relaxed">
+                        Sharing this alert can help your neighbors prepare their farms. Early warning saves lives and livelihoods.
+                    </p>
+<button class="w-full bg-primary text-white font-bold py-3 px-4 rounded-lg flex items-center justify-center gap-2 hover:bg-blue-700 transition-colors shadow-lg shadow-primary/25">
+<span class="material-icons text-sm">share</span>
+                        Share with Community
+                    </button>
+<button class="w-full mt-3 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-semibold py-3 px-4 rounded-lg flex items-center justify-center gap-2 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">
+<span class="material-icons text-sm">support_agent</span>
+                        Contact Support
+                    </button>
+</div>
+<!-- History Note -->
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5">
+<h3 class="font-semibold text-sm mb-3">Alert Timeline</h3>
+<div class="space-y-4 relative before:absolute before:left-2 before:top-2 before:bottom-2 before:w-0.5 before:bg-slate-100 dark:before:bg-slate-800">
+<div class="relative pl-6">
+<span class="absolute left-0 top-1.5 w-4 h-4 rounded-full bg-red-500 ring-4 ring-red-100 dark:ring-red-900/30"></span>
+<div class="text-xs font-bold text-slate-900 dark:text-white">14:30 - Alert Triggered</div>
+<p class="text-[11px] text-slate-500">System detected abnormal surge</p>
+</div>
+<div class="relative pl-6">
+<span class="absolute left-0 top-1.5 w-4 h-4 rounded-full bg-primary"></span>
+<div class="text-xs font-bold text-slate-900 dark:text-white">14:32 - AI Plan Generated</div>
+<p class="text-[11px] text-slate-500">4 protective actions identified</p>
+</div>
+<div class="relative pl-6 opacity-50">
+<span class="absolute left-0 top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-700"></span>
+<div class="text-xs font-bold text-slate-900 dark:text-white">15:12 - Predicted Impact</div>
+<p class="text-[11px] text-slate-500">Flood peak estimated</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Global Footer Action (Mobile Only) -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-white dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 md:hidden">
+<button class="w-full bg-primary text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/30 flex items-center justify-center gap-2">
+<span class="material-icons">check_circle</span>
+            Acknowledge &amp; Start Action Plan
+        </button>
+</div>
+</body></html>

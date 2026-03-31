@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="max-w-md mx-auto bg-white dark:bg-slate-900 min-h-screen flex flex-col shadow-xl">
+<header class="flex items-center p-4 justify-between border-b border-slate-100 dark:border-slate-800">
+<button class="text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold tracking-tight">AgriLink Profile</h1>
+<button class="text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto pb-24">
+<section class="p-6 flex flex-col items-center">
+<div class="relative">
+<div class="w-32 h-32 rounded-full border-4 border-primary/10 p-1">
+<div class="w-full h-full rounded-full bg-cover bg-center" data-alt="Professional portrait of a modern farmer in rural setting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBI4sd00RmbGn2OTBF2TZCrlMLJ8i_7n5rpDKGNrSizIjapbGEQWMITy2VSNwCKLw0qOSNTrByQ5uFg4hlcbu_LiOsD8NBB3ponFRB_li7BZeShimaMLmue5vub5yLYza9E51Ibe87nDO2Zr67FQ6r4qd63A64C9eiLjcO2MkKsdlxKZogiFyJniKmPTIJfA-ezslhpDLq4vlF9_oNdkro1MHfqaa1DSvVYyRoK_depfhzOUlZEFBHG_YInp4UipTMBb7A6GqZoQObB')">
+</div>
+</div>
+<div class="absolute bottom-0 right-0 bg-primary text-white p-1.5 rounded-full border-2 border-white dark:border-slate-900">
+<span class="material-symbols-outlined text-sm block">verified</span>
+</div>
+</div>
+<div class="mt-4 text-center">
+<h2 class="text-2xl font-bold">Johnathan Miller</h2>
+<p class="text-slate-500 dark:text-slate-400 flex items-center justify-center gap-1 mt-1">
+<span class="material-symbols-outlined text-sm">location_on</span>
+                        Green Valley Farms • Salinas, CA
+                    </p>
+</div>
+</section>
+<section class="px-4 grid grid-cols-3 gap-3 mb-8">
+<div class="bg-primary/5 dark:bg-primary/10 border border-primary/10 rounded-xl p-3 text-center">
+<p class="text-xl font-bold text-primary leading-none">15</p>
+<p class="text-[10px] uppercase tracking-wider font-semibold text-slate-500 dark:text-slate-400 mt-2">Years Farming</p>
+</div>
+<div class="bg-primary/5 dark:bg-primary/10 border border-primary/10 rounded-xl p-3 text-center">
+<p class="text-xl font-bold text-primary leading-none truncate">Corn, Soy</p>
+<p class="text-[10px] uppercase tracking-wider font-semibold text-slate-500 dark:text-slate-400 mt-2">Primary Crops</p>
+</div>
+<div class="bg-primary/5 dark:bg-primary/10 border border-primary/10 rounded-xl p-3 text-center">
+<p class="text-xl font-bold text-primary leading-none">4.9</p>
+<p class="text-[10px] uppercase tracking-wider font-semibold text-slate-500 dark:text-slate-400 mt-2">Trust Rating</p>
+</div>
+</section>
+<section class="space-y-6 px-4">
+<div>
+<h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest px-2 mb-3">Account Information</h3>
+<div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl overflow-hidden">
+<div class="flex items-center gap-4 p-4 border-b border-slate-100 dark:border-slate-800">
+<span class="material-symbols-outlined text-primary">person</span>
+<div class="flex-1">
+<p class="text-xs text-slate-500">Full Name</p>
+<p class="font-medium">Johnathan Miller</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 text-sm">chevron_right</span>
+</div>
+<div class="flex items-center gap-4 p-4 border-b border-slate-100 dark:border-slate-800">
+<span class="material-symbols-outlined text-primary">mail</span>
+<div class="flex-1">
+<p class="text-xs text-slate-500">Email Address</p>
+<p class="font-medium">j.miller@greenvalley.com</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 text-sm">chevron_right</span>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest px-2 mb-3">Farm Details</h3>
+<div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl overflow-hidden">
+<div class="flex items-center gap-4 p-4 border-b border-slate-100 dark:border-slate-800">
+<span class="material-symbols-outlined text-primary">agriculture</span>
+<div class="flex-1">
+<p class="text-xs text-slate-500">Farm Type</p>
+<p class="font-medium">Large-Scale Commercial</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 border-b border-slate-100 dark:border-slate-800">
+<span class="material-symbols-outlined text-primary">straighten</span>
+<div class="flex-1">
+<p class="text-xs text-slate-500">Total Acreage</p>
+<p class="font-medium">2,450 Acres</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4">
+<span class="material-symbols-outlined text-primary">map</span>
+<div class="flex-1">
+<p class="text-xs text-slate-500">Parcel Map</p>
+<p class="font-medium">Salinas Valley - Plot 4B</p>
+</div>
+<button class="text-primary text-sm font-bold">View Map</button>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest px-2 mb-3">Documents &amp; Compliance</h3>
+<div class="space-y-2">
+<div class="flex items-center gap-3 p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg">
+<span class="material-symbols-outlined text-red-500">picture_as_pdf</span>
+<div class="flex-1">
+<p class="text-sm font-semibold">2024 Tax Certification.pdf</p>
+<p class="text-xs text-slate-500">Uploaded 2 days ago</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">download</span>
+</div>
+<div class="flex items-center gap-3 p-3 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg">
+<span class="material-symbols-outlined text-blue-500">description</span>
+<div class="flex-1">
+<p class="text-sm font-semibold">Lease Agreement.docx</p>
+<p class="text-xs text-slate-500">Expires Jan 2026</p>
+</div>
+<span class="material-symbols-outlined text-slate-400">download</span>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest px-2 mb-3">Support</h3>
+<div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl overflow-hidden">
+<button class="w-full flex items-center gap-4 p-4 border-b border-slate-100 dark:border-slate-800 text-left hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-primary">help</span>
+<p class="font-medium flex-1">Help Center</p>
+<span class="material-symbols-outlined text-slate-400 text-sm">open_in_new</span>
+</button>
+<button class="w-full flex items-center gap-4 p-4 text-left hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-primary">support_agent</span>
+<p class="font-medium flex-1">Contact AI Advisor</p>
+<span class="material-symbols-outlined text-slate-400 text-sm">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="pt-4 pb-8">
+<button class="w-full p-4 rounded-xl border-2 border-slate-200 dark:border-slate-800 text-red-500 font-bold hover:bg-red-50 dark:hover:bg-red-900/10 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">logout</span>
+                        Log Out
+                    </button>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-t border-slate-100 dark:border-slate-800 flex items-center justify-around px-4 py-3 z-50">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Market</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">monitoring</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Insights</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-[1]">person</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>

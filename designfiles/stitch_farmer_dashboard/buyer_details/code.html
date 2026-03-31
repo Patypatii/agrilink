@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Buyer Details - AgriLink AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden max-w-md mx-auto shadow-2xl">
+<!-- Top App Bar -->
+<div class="flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-slate-200 dark:border-slate-800">
+<div class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Buyer Details</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex items-center justify-center rounded-lg h-12 bg-transparent text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Profile Header -->
+<div class="flex p-6 bg-white dark:bg-background-dark">
+<div class="flex w-full flex-col gap-4 items-center">
+<div class="flex gap-4 flex-col items-center">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-32 w-32 border-4 border-primary/10 shadow-lg" data-alt="Modern corporate office building exterior profile" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCd9YLlrOdsO6b-hOp3bc7UoVtJlKwcB06M62sc0b6tQZmyYPiJG0gVvHmEdHFsBDNqo8EuI52VZzPd3saxF9RIVJUCR8C9VcCGpYc98drhFrsQkCeJP1ekUFm4igislyVMzCuubq65CJduGmHrdyaHlNNaJuI1oLN7HikYHTwCYskpZX3uMxc25RxULyOkLdkXCebJ90lWMoB6SW2H-8M9-mG9LvBJQ6hwfUSF9MpowWKceYxrdEioRMww7-U7MoP2XJka1Mlc3ov2");'>
+</div>
+<div class="absolute bottom-1 right-1 bg-primary text-white p-1 rounded-full border-2 border-white dark:border-background-dark">
+<span class="material-symbols-outlined text-sm block" style="font-variation-settings: 'FILL' 1">verified</span>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center">
+<div class="flex items-center gap-2">
+<p class="text-slate-900 dark:text-slate-100 text-2xl font-bold leading-tight tracking-tight text-center">GreenHarvest Exports</p>
+</div>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-yellow-500 text-sm" style="font-variation-settings: 'FILL' 1">star</span>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold">4.8</p>
+<span class="text-slate-500 dark:text-slate-400 text-sm font-normal">(124 reviews)</span>
+</div>
+<div class="flex items-center gap-1 mt-2 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<p class="text-sm font-normal">Johannesburg, South Africa</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Buyer Stats Grid -->
+<div class="flex flex-wrap gap-3 p-4">
+<div class="flex min-w-[100px] flex-1 flex-col gap-2 rounded-xl p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<span class="material-symbols-outlined text-primary text-xl">shopping_cart</span>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Purchases</p>
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">1,240 Tons</p>
+</div>
+<div class="flex min-w-[100px] flex-1 flex-col gap-2 rounded-xl p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<span class="material-symbols-outlined text-primary text-xl">calendar_today</span>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Active Since</p>
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">2018</p>
+</div>
+<div class="flex min-w-[100px] flex-1 flex-col gap-2 rounded-xl p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<span class="material-symbols-outlined text-primary text-xl">payments</span>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase tracking-wider">Avg. Pay</p>
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">3 Days</p>
+</div>
+</div>
+<!-- Preferred Crops -->
+<div class="px-4 py-2">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight mb-3">Preferred Crops</h3>
+<div class="flex gap-2 flex-wrap">
+<div class="flex h-9 items-center justify-center gap-x-2 rounded-full bg-primary/10 border border-primary/20 px-4">
+<p class="text-primary text-sm font-semibold">Maize</p>
+</div>
+<div class="flex h-9 items-center justify-center gap-x-2 rounded-full bg-primary/10 border border-primary/20 px-4">
+<p class="text-primary text-sm font-semibold">Soybeans</p>
+</div>
+<div class="flex h-9 items-center justify-center gap-x-2 rounded-full bg-primary/10 border border-primary/20 px-4">
+<p class="text-primary text-sm font-semibold">Wheat</p>
+</div>
+<div class="flex h-9 items-center justify-center gap-x-2 rounded-full bg-primary/10 border border-primary/20 px-4">
+<p class="text-primary text-sm font-semibold">Sunflower Seeds</p>
+</div>
+</div>
+</div>
+<!-- Recent Activity -->
+<div class="px-4 py-6">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold">Recent Successful Trades</h3>
+<p class="text-primary text-sm font-semibold cursor-pointer">View All</p>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-4 p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="h-10 w-10 rounded-lg bg-green-100 dark:bg-green-900/30 flex items-center justify-center text-green-600">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 font-semibold text-sm">50 Tons Yellow Maize</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Closed on Oct 12, 2023</p>
+</div>
+<div class="text-right">
+<p class="text-slate-900 dark:text-slate-100 font-bold text-sm">$12,500</p>
+<p class="text-green-500 text-[10px] font-bold uppercase">Completed</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-3 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="h-10 w-10 rounded-lg bg-green-100 dark:bg-green-900/30 flex items-center justify-center text-green-600">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 font-semibold text-sm">20 Tons Soybeans</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Closed on Oct 05, 2023</p>
+</div>
+<div class="text-right">
+<p class="text-slate-900 dark:text-slate-100 font-bold text-sm">$8,200</p>
+<p class="text-green-500 text-[10px] font-bold uppercase">Completed</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Testimonials/Reviews -->
+<div class="px-4 py-4 pb-32">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold mb-4">Farmer Reviews</h3>
+<div class="space-y-4">
+<div class="p-4 bg-primary/5 dark:bg-primary/10 rounded-xl border border-primary/10">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-2">
+<div class="h-8 w-8 rounded-full bg-slate-300 dark:bg-slate-700" data-alt="Portrait of a smiling male farmer" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCVknTo-__sK5gM6m8hkfh-E54FcPdSkpKmNCAqzMMmXGigYJZxgqp8cjGp0tOedKShPr-GDgGJL3Yrx79BezLaCrqExcZshreXZr4h0EdrtBmzUCZkxrsnfUonV-wljJrI0nR_HcMuKmIrE-5KFDbilbWDc6iSeYRcT8uTCq0X2UurECxmpz9T4VppCzDpi68LsSoPRop6h_ildknNibnJu4skMoZ9YCQekdEvnJ2HcTVijmhu-yYMVs7Tt9PEbtfh1Wx8vy3MLJCV");'></div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-xs font-bold">Lukas Mbeki</p>
+<p class="text-slate-500 dark:text-slate-400 text-[10px]">Maize Producer</p>
+</div>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-yellow-500 text-xs" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-yellow-500 text-xs" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-yellow-500 text-xs" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-yellow-500 text-xs" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-yellow-500 text-xs" style="font-variation-settings: 'FILL' 1">star</span>
+</div>
+</div>
+<p class="text-slate-700 dark:text-slate-300 text-xs italic leading-relaxed">"Extremely reliable buyer. Payment was processed within 48 hours of delivery. Highly recommended for maize exports."</p>
+</div>
+<div class="p-4 bg-primary/5 dark:bg-primary/10 rounded-xl border border-primary/10">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-2">
+<div class="h-8 w-8 rounded-full bg-slate-300 dark:bg-slate-700" data-alt="Portrait of a female business owner" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDcoFGdngYI3onfkJg2zhshFa81UExZUx5nqjmdYtSRQrSp_K377RGacLRJfaijlkAXKqu1n-B6GFfYCMq_uB94xGFRYyhcC4pWkJZhHILRIQerw2i6iRCl47ftUgbbHQD94qO49GfPDjOxCqszeHXbqhRk5eNhdJSry-wX6lD4IirLiIM1YChKNZE8EfwmT_wm_ox-i6FpPxGbO4ch1IVyDvwocQU0Ojiq1MNJBLOJvmttr8-s03_GrqDSTmDa7z94YdeQOa53WsVk");'></div>
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-xs font-bold">Sarah Jenkins</p>
+<p class="text-slate-500 dark:text-slate-400 text-[10px]">Soybean Specialist</p>
+</div>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-yellow-500 text-xs" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-yellow-500 text-xs" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-yellow-500 text-xs" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-yellow-500 text-xs" style="font-variation-settings: 'FILL' 1">star</span>
+<span class="material-symbols-outlined text-slate-300 text-xs">star</span>
+</div>
+</div>
+<p class="text-slate-700 dark:text-slate-300 text-xs italic leading-relaxed">"Consistent communication throughout the trade process. Professional logistics handling."</p>
+</div>
+</div>
+</div>
+<!-- Action Footer -->
+<div class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-white/80 dark:bg-background-dark/80 backdrop-blur-md p-4 flex gap-3 border-t border-slate-200 dark:border-slate-800">
+<button class="flex-1 flex items-center justify-center gap-2 h-14 rounded-xl border border-primary text-primary font-bold bg-white dark:bg-transparent hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined">chat_bubble</span>
+                Message
+            </button>
+<button class="flex-[1.5] flex items-center justify-center gap-2 h-14 rounded-xl bg-primary text-white font-bold shadow-lg shadow-primary/30 hover:bg-primary/90 transition-all active:scale-95">
+<span class="material-symbols-outlined">handshake</span>
+                Initiate Trade
+            </button>
+</div>
+</div>
+</body></html>

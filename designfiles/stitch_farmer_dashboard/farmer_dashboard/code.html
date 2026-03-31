@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AgriLink AI - Farmer Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 transition-colors duration-200">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header / Top Bar -->
+<header class="flex items-center bg-white dark:bg-slate-900 p-4 border-b border-slate-200 dark:border-slate-800 sticky top-0 z-50 justify-between">
+<div class="flex items-center gap-3">
+<div class="size-10 shrink-0 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">agriculture</span>
+</div>
+<div>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-tight">AgriLink AI</h2>
+<p class="text-xs text-slate-500">Precision Farming</p>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex items-center justify-center rounded-full size-10 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="size-10 bg-center bg-cover rounded-full border-2 border-primary/20" data-alt="Portrait of a professional farmer smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDP00TznEDYr2XE-QiQiLPGT1iO9pFBp40l8z_-5oHLPgQjm6LZzcTkZCQXLtaZVCEbLHasXzO0b54H7DMTOmlDfPeqX2XiTWEAmig0GdxrZbBS8KNZLRBYGZjd4Xo4MPi4agomZcqy60t9KOpYA5kCSSo9FKHjtwqH9TM3kFhyjKYJqQoQajjtuCXMfvY0zVKFWS4JExl7G8iU5iIrzLpomAGa9ap814mCrThdkymG38g13rvE2ENyxfENJJDwztC9zltrQVWACVOJ");'></div>
+</div>
+</header>
+<main class="flex-1 pb-24">
+<!-- Hero Section -->
+<section class="p-4 md:p-6">
+<div class="bg-white dark:bg-slate-900 rounded-xl p-6 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex gap-6 items-center">
+<div class="bg-primary/10 rounded-2xl min-w-24 h-24 flex flex-col items-center justify-center text-primary">
+<span class="material-symbols-outlined text-4xl">wb_sunny</span>
+<span class="font-bold text-lg">28°C</span>
+</div>
+<div class="flex flex-col">
+<h1 class="text-slate-900 dark:text-white text-2xl font-extrabold tracking-tight">Welcome back, Silas</h1>
+<p class="text-slate-500 dark:text-slate-400 text-base">Sunny skies today • Soil moisture: 42%</p>
+<div class="mt-2 flex items-center gap-2 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 px-3 py-1 rounded-full text-sm font-medium w-fit">
+<span class="material-symbols-outlined text-sm">check_circle</span>
+                                    Optimal Crop Health
+                                </div>
+</div>
+</div>
+<div class="flex gap-4 border-t md:border-t-0 md:border-l border-slate-100 dark:border-slate-800 pt-4 md:pt-0 md:pl-6">
+<div class="text-center px-2">
+<p class="text-slate-500 text-xs uppercase tracking-wider font-semibold">Crops</p>
+<p class="text-xl font-bold">12.4 Ha</p>
+</div>
+<div class="text-center px-2">
+<p class="text-slate-500 text-xs uppercase tracking-wider font-semibold">Yield Forecast</p>
+<p class="text-xl font-bold">+12%</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Actions -->
+<section class="px-4 md:px-6 mb-6">
+<h3 class="text-slate-900 dark:text-white text-lg font-bold mb-4">Quick Insights</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+<!-- Get AI Advice -->
+<div class="bg-primary text-white rounded-xl p-5 flex flex-col justify-between h-40 cursor-pointer hover:bg-primary/90 transition-colors">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+<span class="material-symbols-outlined">arrow_forward_ios</span>
+</div>
+<div>
+<p class="font-bold text-lg">Get AI Advice</p>
+<p class="text-white/80 text-sm leading-snug">Real-time analysis of crop patterns &amp; suggestions</p>
+</div>
+</div>
+<!-- Market Prices -->
+<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-5 flex flex-col justify-between h-40 cursor-pointer hover:border-primary/50 transition-colors">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-3xl text-primary">trending_up</span>
+<span class="material-symbols-outlined text-slate-400">arrow_forward_ios</span>
+</div>
+<div>
+<p class="font-bold text-lg">View Market Prices</p>
+<p class="text-slate-500 text-sm leading-snug">Current commodity rates and global trends</p>
+</div>
+</div>
+<!-- Lab Analysis -->
+<div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl p-5 flex flex-col justify-between h-40 cursor-pointer hover:border-primary/50 transition-colors">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-3xl text-emerald-500">biotech</span>
+<span class="material-symbols-outlined text-slate-400">arrow_forward_ios</span>
+</div>
+<div>
+<p class="font-bold text-lg">Health Lab Analysis</p>
+<p class="text-slate-500 text-sm leading-snug">Detailed pest and soil nutrition reports</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Price Trends & Status -->
+<section class="px-4 md:px-6 grid grid-cols-1 lg:grid-cols-3 gap-6">
+<div class="lg:col-span-2 bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6">
+<div class="flex items-center justify-between mb-6">
+<h4 class="font-bold text-slate-900 dark:text-white">Crop Price Trends</h4>
+<select class="bg-slate-100 dark:bg-slate-800 border-none rounded-lg text-sm px-3 py-1 outline-none focus:ring-2 focus:ring-primary/20">
+<option>Wheat</option>
+<option>Corn</option>
+<option>Soybeans</option>
+</select>
+</div>
+<!-- Chart Placeholder -->
+<div class="h-48 flex items-end gap-2 px-2">
+<div class="bg-primary/20 w-full h-[60%] rounded-t-lg relative group">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 bg-slate-800 text-white text-[10px] px-2 py-1 rounded transition-opacity">$210</div>
+</div>
+<div class="bg-primary/20 w-full h-[75%] rounded-t-lg relative group">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 bg-slate-800 text-white text-[10px] px-2 py-1 rounded transition-opacity">$240</div>
+</div>
+<div class="bg-primary/20 w-full h-[55%] rounded-t-lg relative group">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 bg-slate-800 text-white text-[10px] px-2 py-1 rounded transition-opacity">$195</div>
+</div>
+<div class="bg-primary/40 w-full h-[85%] rounded-t-lg relative group">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 bg-slate-800 text-white text-[10px] px-2 py-1 rounded transition-opacity">$280</div>
+</div>
+<div class="bg-primary w-full h-[95%] rounded-t-lg relative group">
+<div class="absolute -top-8 left-1/2 -translate-x-1/2 opacity-0 group-hover:opacity-100 bg-slate-800 text-white text-[10px] px-2 py-1 rounded transition-opacity">$310</div>
+</div>
+</div>
+<div class="flex justify-between mt-4 text-xs text-slate-400 font-medium px-2">
+<span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between">
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white mb-4">Farm Map Overview</h4>
+<div class="aspect-square bg-slate-200 dark:bg-slate-800 rounded-lg overflow-hidden relative group">
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl text-slate-400">map</span>
+</div>
+<img class="w-full h-full object-cover opacity-50 group-hover:opacity-80 transition-opacity" data-alt="Satellite map view of farm fields" data-location="Rural Iowa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbqM6CehIFflS5UunPk1JgfaYRDUSTKpdbwLV6yK4jafib2OfUntutDd7FR3-ifJc1n4ej4sROYwheNJ6xN2mJqNfNuvz3h8Od_Ssv0sNaXuyqVr2IxDJlSC4YHtrRgO32Bxq01cnwDyI3Zc2Mv7cOrmGqT0ajNLeZgar5iQP2XiRMwPRVrgShWbylybNk0V1rYvUgdJCB7G9DPMXLQRFKM3CXpDzPUF31Py6AusNG6i8ZfhVb2Y4GqhsTAXbdPke_Bbv_3kWd3doJ"/>
+<div class="absolute top-2 right-2 bg-white dark:bg-slate-900 rounded-full px-2 py-1 text-[10px] font-bold shadow-sm">GPS Active</div>
+</div>
+</div>
+<button class="mt-4 w-full py-3 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 rounded-lg font-bold text-sm hover:bg-primary/10 hover:text-primary transition-all">
+                        Open Full Map
+                    </button>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-4 pb-4 pt-2 flex items-center justify-between z-50">
+<a class="flex flex-1 flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-[1]">home</span>
+<span class="text-[10px] font-bold">Home</span>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="text-[10px] font-medium">Markets</span>
+</a>
+<div class="flex flex-1 justify-center -mt-8">
+<button class="size-14 bg-primary text-white rounded-full shadow-lg shadow-primary/30 flex items-center justify-center border-4 border-white dark:border-slate-900">
+<span class="material-symbols-outlined text-2xl">add</span>
+</button>
+</div>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">forum</span>
+<span class="text-[10px] font-medium">Advice</span>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Trade Setup - AgriLink AI</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen w-full max-w-md mx-auto flex-col bg-white dark:bg-slate-950 shadow-2xl overflow-x-hidden">
+<!-- Header -->
+<div class="flex items-center bg-white dark:bg-slate-900 p-4 border-b border-slate-100 dark:border-slate-800 sticky top-0 z-10">
+<button class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 ml-2">Trade Setup</h2>
+<button class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center rounded-full">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="flex-1 overflow-y-auto pb-24">
+<!-- Trade Partner Section -->
+<div class="px-4 pt-6">
+<h3 class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider mb-3">Trade Partner</h3>
+<div class="flex items-center gap-4 bg-slate-50 dark:bg-slate-900/50 p-4 rounded-xl border border-slate-100 dark:border-slate-800">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-14 w-14 border-2 border-primary/20" data-alt="Modern corporate office building logo for GreenHarvest Exports" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDpOQ3BCK35DhoDeSRz0IB8Y76hpq65nz3O4d77CaN0WgB85BZxAGIjoo-aNkqrFNKCPsK3eh8RAhVrUDB3yu7jBNsqpSIo1a1Zt7OfUEKyc5FOVm-ZVj8TqYCHK5FuXbYlmcz1oGPFQq_8cl9qfk8XEPvDGnaSeKogAtPrvC63vCxA2CKC5Kr1YvBtRxdpzBYD8CyI0cqxPsfk7Q1J0RhmgKvjdM2hljbEQhXCxZFg21UtruXLmI3DxwXGo7RFH8yjPW3KzOErS72L");'>
+</div>
+<div class="flex flex-col justify-center flex-1">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold leading-normal">GreenHarvest Exports</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1">verified</span>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal">Verified Premium Buyer</p>
+</div>
+</div>
+<button class="text-primary bg-primary/10 p-2 rounded-full">
+<span class="material-symbols-outlined">info</span>
+</button>
+</div>
+</div>
+<!-- Crop Details Section -->
+<div class="px-4 pt-8">
+<h3 class="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider mb-4">Crop Details</h3>
+<div class="space-y-5">
+<!-- Select Crop -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Select Crop</label>
+<div class="relative">
+<select class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 appearance-none focus:ring-2 focus:ring-primary focus:border-primary outline-none text-slate-900 dark:text-slate-100">
+<option>Yellow Maize (Premium)</option>
+<option>White Maize</option>
+<option>Soybeans</option>
+<option>Hard Red Wheat</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Quantity with Unit Selector -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Quantity</label>
+<div class="flex gap-2">
+<input class="flex-1 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary outline-none text-slate-900 dark:text-slate-100" placeholder="0.00" type="number"/>
+<div class="relative w-1/3">
+<select class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 appearance-none focus:ring-2 focus:ring-primary focus:border-primary outline-none text-slate-900 dark:text-slate-100">
+<option>Tons</option>
+<option>KG</option>
+<option>Bags</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none text-sm">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Expected Price -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Expected Price per Unit</label>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 font-semibold text-slate-500">$</span>
+<input class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl pl-8 pr-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary outline-none text-slate-900 dark:text-slate-100" placeholder="0.00" type="number"/>
+<div class="absolute right-4 top-1/2 -translate-y-1/2 text-xs font-bold text-slate-400">USD</div>
+</div>
+</div>
+<!-- Delivery Date -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Preferred Delivery Date</label>
+<div class="relative">
+<input class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary outline-none text-slate-900 dark:text-slate-100" type="date"/>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none">calendar_today</span>
+</div>
+</div>
+<!-- Additional Terms -->
+<div class="flex flex-col gap-2">
+<label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Additional Terms / Notes</label>
+<textarea class="w-full bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary focus:border-primary outline-none text-slate-900 dark:text-slate-100 resize-none" placeholder="e.g., Moisture content below 13.5%, payment upon delivery inspection..." rows="3"></textarea>
+</div>
+</div>
+</div>
+<!-- Trade Security Badge -->
+<div class="m-4 mt-8 p-4 bg-blue-50 dark:bg-primary/5 rounded-xl border border-primary/20 flex gap-3">
+<span class="material-symbols-outlined text-primary">gpp_good</span>
+<div>
+<p class="text-sm font-bold text-primary">AgriLink Trade Protection</p>
+<p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">This trade is protected by our smart-contract escrow system. Your funds and produce are secure.</p>
+</div>
+</div>
+</div>
+<!-- Sticky Footer with Review Button -->
+<div class="absolute bottom-16 left-0 right-0 p-4 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md border-t border-slate-100 dark:border-slate-800">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/25 transition-all active:scale-[0.98] flex items-center justify-center gap-2">
+<span>Review Trade Proposal</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="flex gap-2 border-t border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 pb-3 pt-2 fixed bottom-0 w-full max-w-md">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">home</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-tight">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">monitoring</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-tight">Market</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">handshake</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-tight">Trades</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">inventory_2</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-tight">Storage</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">account_circle</span>
+</div>
+<p class="text-xs font-medium leading-normal tracking-tight">Profile</p>
+</a>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AgriLink AI - Deep Dive Analysis</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#136dec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden font-display">
+<!-- Top App Bar -->
+<div class="flex items-center bg-white dark:bg-slate-900 p-4 pb-2 justify-between sticky top-0 z-50 border-b border-slate-200 dark:border-slate-800">
+<div class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Deep Dive Analysis</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex items-center justify-center rounded-lg h-12 bg-transparent text-slate-900 dark:text-slate-100 p-0">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+<!-- Hero Header -->
+<div class="@container">
+<div class="@[480px]:px-4 @[480px]:py-3">
+<div class="bg-cover bg-center flex flex-col justify-end overflow-hidden bg-slate-200 dark:bg-slate-800 @[480px]:rounded-xl min-h-80 relative" data-alt="Close up of diseased maize leaf with blight spots" style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 50%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDfD6wefftfO4BbK5jaqzzM62Q4ClxZTHwRUhnFEboq5wMciSzQOtXRfdqbE8lXWN0_wpoRI9gov2NoKJoJLDIxWA4wduEIEE110rn1gijesAiFLbQKnWlGzT6f79Fqqdl9ySE1mNc3Q4bTgYKw3pfhdFYHikjk-FgpZw5J_20_xeZjP2WKDm7cvz_XLTmlZS9fyobTy1Bt6aGK66JvjKfKaoZgOPv4unnwTIqmd4orcKh62JK08V2Jbf_GPo58z7BbzaxoibpDgh8S");'>
+<div class="flex p-6 flex-col gap-1">
+<span class="bg-red-500 text-white text-xs font-bold px-2 py-1 rounded w-fit uppercase tracking-wider">Alert Detected</span>
+<p class="text-white tracking-light text-[28px] font-bold leading-tight">Maize Leaf Blight</p>
+<p class="text-white/80 text-sm">Detected on Field B-12 • 2 hours ago</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Stats -->
+<div class="flex flex-wrap gap-4 p-4">
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-6 bg-white dark:bg-slate-900 shadow-sm border border-slate-200 dark:border-slate-800">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal">AI Confidence</p>
+<p class="text-slate-900 dark:text-slate-100 tracking-light text-2xl font-bold leading-tight">98.4%</p>
+<p class="text-emerald-600 dark:text-emerald-400 text-sm font-medium leading-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">verified</span> Verified Match
+            </p>
+</div>
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-6 bg-white dark:bg-slate-900 shadow-sm border border-slate-200 dark:border-slate-800">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal">Affected Area</p>
+<p class="text-slate-900 dark:text-slate-100 tracking-light text-2xl font-bold leading-tight">~15%</p>
+<p class="text-amber-600 dark:text-amber-400 text-sm font-medium leading-normal flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">trending_up</span> Spreading
+            </p>
+</div>
+</div>
+<!-- AI Detailed Analysis -->
+<div class="px-4 py-2">
+<div class="bg-primary/5 border border-primary/20 rounded-xl p-5">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary">psychology</span>
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight">AI Insights</h2>
+</div>
+<p class="text-slate-700 dark:text-slate-300 text-base font-normal leading-relaxed">
+                The analysis identifies necrotic lesions typical of <span class="font-semibold italic">Exserohilum turcicum</span>. Current high humidity (85%) and moderate temperatures (22°C) in your region are providing optimal conditions for spore germination. Immediate action is required to prevent yield loss of up to 30%.
+            </p>
+</div>
+</div>
+<!-- Treatment Plan -->
+<div class="px-4 py-6">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight mb-4">Step-by-Step Treatment Plan</h2>
+<div class="space-y-4">
+<!-- Step 1 -->
+<div class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="size-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm">1</div>
+<div class="w-0.5 h-full bg-slate-200 dark:bg-slate-800 mt-2"></div>
+</div>
+<div class="pb-6">
+<h3 class="font-bold text-slate-900 dark:text-slate-100">Isolate Infected Rows</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm mt-1">Remove severely infected leaves and dispose of them away from the field to reduce inoculum load.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="size-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm">2</div>
+<div class="w-0.5 h-full bg-slate-200 dark:bg-slate-800 mt-2"></div>
+</div>
+<div class="pb-6">
+<h3 class="font-bold text-slate-900 dark:text-slate-100">Fungicide Application</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm mt-1">Apply a recommended triazole or strobilurin-based fungicide. Evening application is best for absorption.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="size-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm">3</div>
+</div>
+<div class="pb-2">
+<h3 class="font-bold text-slate-900 dark:text-slate-100">Monitoring</h3>
+<p class="text-slate-600 dark:text-slate-400 text-sm mt-1">Re-scan the field in 48 hours to track treatment efficacy and ensure no further spread.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Actions -->
+<div class="flex flex-col gap-3 px-4 pb-8">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined">shopping_cart</span>
+            Buy Recommended Treatment
+        </button>
+<button class="w-full bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-slate-900 dark:text-slate-100 font-bold py-4 rounded-xl flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined text-primary">support_agent</span>
+            Talk to an Agronomy Expert
+        </button>
+</div>
+<!-- Spacer for floating chat -->
+<div class="h-24"></div>
+<!-- Sticky Chat Box -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-t border-slate-200 dark:border-slate-800">
+<div class="max-w-4xl mx-auto relative">
+<input class="w-full pl-4 pr-12 py-3 bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-full focus:ring-2 focus:ring-primary focus:border-transparent outline-none" placeholder="Ask AgriLink AI a question..." type="text"/>
+<button class="absolute right-2 top-1/2 -translate-y-1/2 size-10 bg-primary text-white rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>
